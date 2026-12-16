@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "generated_at": "2026-12-16T03:30",
+  "generated_at": "2026-12-16T08:06",
   "snapshot_days": 41,
   "pool_size": 3700,
   "groups": [
@@ -29,9 +29,9 @@
             {
               "full_name": "doorlessai/explainer-video",
               "url": "https://github.com/doorlessai/explainer-video",
-              "stars": 1649,
-              "forks": 219,
-              "delta": 986,
+              "stars": 1794,
+              "forks": 240,
+              "delta": 1131,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-12-06T11:32:02Z",
@@ -63,11 +63,41 @@
               "score": 92
             },
             {
+              "full_name": "TubeLabHQ/youtube-research-skills",
+              "url": "https://github.com/TubeLabHQ/youtube-research-skills",
+              "stars": 1403,
+              "forks": 169,
+              "delta": 904,
+              "velocity": null,
+              "age_days": null,
+              "created_at": "2026-11-04T20:44:33Z",
+              "pushed_at": "2026-12-15T17:03:27Z",
+              "language": "JavaScript",
+              "topics": [
+                "agent-skills",
+                "ai-agents",
+                "claude-code",
+                "claude-skills",
+                "codex",
+                "codex-skill",
+                "competitor-analysis",
+                "content-marketing",
+                "market-research",
+                "workflow-automation",
+                "youtube",
+                "youtube-research",
+                "youtube-research-automation",
+                "youtube-strategy"
+              ],
+              "summary": "YouTube 选题与竞品调研技能包，覆盖爆款筛选、评论挖掘、标题公式和赞助商线索，适合做频道增长和内容营销的人。",
+              "score": 86
+            },
+            {
               "full_name": "PopostAI/popost",
               "url": "https://github.com/PopostAI/popost",
-              "stars": 1076,
-              "forks": 145,
-              "delta": 771,
+              "stars": 1122,
+              "forks": 156,
+              "delta": 817,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-11-19T07:20:33Z",
@@ -96,14 +126,14 @@
                 "youtube"
               ],
               "summary": "把 TikTok、YouTube 等 10+ 平台链接转成可编辑项目，200+ 模板配 20+ agent，适合做内容二次分发和图文轮播的运营者。",
-              "score": 85
+              "score": 83
             },
             {
               "full_name": "shanraisshan/claude-code-best-practice",
               "url": "https://github.com/shanraisshan/claude-code-best-practice",
-              "stars": 70265,
-              "forks": 6956,
-              "delta": 372,
+              "stars": 70475,
+              "forks": 6973,
+              "delta": 582,
               "velocity": null,
               "age_days": null,
               "created_at": "2025-10-31T14:15:28Z",
@@ -132,48 +162,18 @@
                 "vibe-coding"
               ],
               "summary": "Claude Code 从 vibe coding 到 agentic engineering 的实践合集，7 万星但以文档经验为主，适合想系统提升工作流的重度用户。",
-              "score": 74
-            },
-            {
-              "full_name": "TubeLabHQ/youtube-research-skills",
-              "url": "https://github.com/TubeLabHQ/youtube-research-skills",
-              "stars": 870,
-              "forks": 124,
-              "delta": 371,
-              "velocity": null,
-              "age_days": null,
-              "created_at": "2026-11-04T20:44:33Z",
-              "pushed_at": "2026-12-15T17:03:27Z",
-              "language": "JavaScript",
-              "topics": [
-                "agent-skills",
-                "ai-agents",
-                "claude-code",
-                "claude-skills",
-                "codex",
-                "codex-skill",
-                "competitor-analysis",
-                "content-marketing",
-                "market-research",
-                "workflow-automation",
-                "youtube",
-                "youtube-research",
-                "youtube-research-automation",
-                "youtube-strategy"
-              ],
-              "summary": "YouTube 选题与竞品调研技能包，覆盖爆款筛选、评论挖掘、标题公式和赞助商线索，适合做频道增长和内容营销的人。",
-              "score": 72
+              "score": 79
             },
             {
               "full_name": "EL4CTEO/blender-skills",
               "url": "https://github.com/EL4CTEO/blender-skills",
-              "stars": 6322,
-              "forks": 576,
-              "delta": 347,
+              "stars": 6338,
+              "forks": 577,
+              "delta": 363,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-10-14T19:08:14Z",
-              "pushed_at": "2026-12-11T23:59:56Z",
+              "pushed_at": "2026-12-15T21:54:39Z",
               "language": "Python",
               "topics": [
                 "3d",
@@ -195,15 +195,15 @@
                 "unity",
                 "unreal-engine"
               ],
-              "summary": "把 Blender 5.3 建模、UV、PBR、绑定、动画、导出流程封装成 agent 技能，让 Claude Code 直接驱动 bpy，适合做游戏资产的 3D 开发者。",
-              "score": 70
+              "summary": "把 Blender 建模、UV、PBR、烘焙、绑定、动画、导出全流程封装成 Agent Skill，让 Claude Code 直接写 bpy 脚本驱动 Blender，适合做 3D 资产和游戏美术的开发者。",
+              "score": 69
             },
             {
               "full_name": "backnotprop/pstack",
               "url": "https://github.com/backnotprop/pstack",
-              "stars": 7714,
-              "forks": 545,
-              "delta": 261,
+              "stars": 7747,
+              "forks": 546,
+              "delta": 294,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-05-27T02:30:34Z",
@@ -230,13 +230,13 @@
             {
               "full_name": "career-ops-hq/career-ops",
               "url": "https://github.com/career-ops-hq/career-ops",
-              "stars": 88729,
-              "forks": 16113,
-              "delta": 183,
+              "stars": 88769,
+              "forks": 16119,
+              "delta": 223,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-04-04T18:21:18Z",
-              "pushed_at": "2026-12-15T16:09:33Z",
+              "pushed_at": "2026-12-15T22:54:12Z",
               "language": "JavaScript",
               "topics": [
                 "agent-skills",
@@ -260,41 +260,15 @@
                 "open-source",
                 "resume"
               ],
-              "summary": "开源求职 agent：扫职位板、按简历 1-5 打分、定制 ATS 简历和求职信、跟踪投递，适合正在密集找工作并愿意用 agent 提效的人。",
-              "score": 61
-            },
-            {
-              "full_name": "cayden970207/nb3-pixel-character-craft",
-              "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
-              "stars": 807,
-              "forks": 92,
-              "delta": 178,
-              "velocity": null,
-              "age_days": null,
-              "created_at": "2026-12-13T03:00:55Z",
-              "pushed_at": "2026-12-14T17:39:00Z",
-              "language": "Python",
-              "topics": [
-                "agent-skill",
-                "cc0",
-                "gamedev",
-                "godot",
-                "indie-game",
-                "isometric",
-                "nano-banana-3",
-                "pixel-art",
-                "sprite-sheet",
-                "top-down"
-              ],
-              "summary": "Nano Banana 3 像素角色技能包，含 12 套风格模板、CC0 骨骼人偶与无损网格切图，适合做 2D 独立游戏美术的开发者。",
-              "score": 54
+              "summary": "求职 Agent：抓招聘站、按简历给岗位打 1-5 分、生成 ATS 简历和求职信、准备面试并跟踪投递，适合正在找工作、想批量筛岗的开发者。",
+              "score": 60
             },
             {
               "full_name": "coreyhaines31/marketingskills",
               "url": "https://github.com/coreyhaines31/marketingskills",
-              "stars": 66507,
-              "forks": 9940,
-              "delta": 174,
+              "stars": 66544,
+              "forks": 9945,
+              "delta": 211,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-01-15T19:45:23Z",
@@ -323,37 +297,69 @@
                 "skill-md"
               ],
               "summary": "Claude Code 营销技能包，覆盖 CRO、文案、SEO、分析和增长工程，适合独立开发者和小团队把营销动作交给 agent 执行。",
-              "score": 58
+              "score": 59
             },
             {
-              "full_name": "Vincentwei1021/video-shotcraft",
-              "url": "https://github.com/Vincentwei1021/video-shotcraft",
-              "stars": 27251,
-              "forks": 2449,
-              "delta": 165,
+              "full_name": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+              "url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+              "stars": 11977,
+              "forks": 421,
+              "delta": 192,
               "velocity": null,
               "age_days": null,
-              "created_at": "2026-07-19T11:44:41Z",
-              "pushed_at": "2026-12-14T07:24:28Z",
-              "language": "TypeScript",
+              "created_at": "2026-08-29T23:37:01Z",
+              "pushed_at": "2026-12-03T00:16:30Z",
+              "language": "Shell",
               "topics": [
-                "agent-skills",
-                "ai-agents",
-                "ai-video",
+                "ai-seo",
+                "ai-visibility",
+                "backlinks",
+                "claude",
                 "claude-code",
-                "claude-code-skills",
                 "claude-skills",
-                "codex",
-                "motion-design",
-                "motion-graphics",
-                "product-video",
-                "promo-video",
-                "remotion",
-                "video-generation",
-                "video-production"
+                "dataforseo",
+                "generative-engine-optimization",
+                "geo",
+                "geo-mcp",
+                "keyword-research",
+                "llm-seo",
+                "mcp",
+                "mcp-server",
+                "open-source-seo",
+                "rank-tracking",
+                "seo",
+                "seo-audit",
+                "seo-mcp",
+                "seo-mcp-server"
               ],
-              "summary": "基于 Remotion 的产品宣传片技能，124 张分镜卡、150 个动效预览、卡点与音效设计，可导出剪映，适合做产品视频的开发者。",
-              "score": 58
+              "summary": "通过 Ryze MCP 做 SEO 审计、关键词和排名追踪的 Claude 技能集，功能依赖第三方付费数据源，适合做 SEO 的运营者。",
+              "score": 41
+            },
+            {
+              "full_name": "cayden970207/nb3-pixel-character-craft",
+              "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+              "stars": 821,
+              "forks": 94,
+              "delta": 192,
+              "velocity": null,
+              "age_days": null,
+              "created_at": "2026-12-13T03:00:55Z",
+              "pushed_at": "2026-12-14T17:39:00Z",
+              "language": "Python",
+              "topics": [
+                "agent-skill",
+                "cc0",
+                "gamedev",
+                "godot",
+                "indie-game",
+                "isometric",
+                "nano-banana-3",
+                "pixel-art",
+                "sprite-sheet",
+                "top-down"
+              ],
+              "summary": "Nano Banana 3 像素角色技能包，含 12 套风格模板、CC0 骨骼人偶与无损网格切图，适合做 2D 独立游戏美术的开发者。",
+              "score": 52
             }
           ]
         },
@@ -374,13 +380,13 @@
             {
               "full_name": "heygen-com/hyperframes",
               "url": "https://github.com/heygen-com/hyperframes",
-              "stars": 106401,
-              "forks": 10065,
-              "delta": 8847,
+              "stars": 106675,
+              "forks": 10083,
+              "delta": 9121,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-03-10T01:51:06Z",
-              "pushed_at": "2026-12-15T19:24:38Z",
+              "pushed_at": "2026-12-15T23:39:33Z",
               "language": "TypeScript",
               "topics": [
                 "agent-skills",
@@ -404,19 +410,19 @@
                 "video-editor",
                 "video-generation"
               ],
-              "summary": "用 HTML 写视频、渲染成 MP4 的开源 AI 视频编辑器，可让 Claude Code 直接改片，适合想用代码批量做视频的开发者。",
-              "score": 94
+              "summary": "HeyGen 开源的 HTML 转视频工具，用 Claude Code 写 HTML/CSS 动画再渲染成 MP4，能剪辑素材、批量做短视频，适合需要程序化出片的团队。",
+              "score": 93
             },
             {
               "full_name": "mksglu/context-mode",
               "url": "https://github.com/mksglu/context-mode",
-              "stars": 41049,
-              "forks": 2718,
-              "delta": 5906,
+              "stars": 41156,
+              "forks": 2724,
+              "delta": 6013,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-02-23T05:56:28Z",
-              "pushed_at": "2026-12-15T19:18:14Z",
+              "pushed_at": "2026-12-15T22:52:18Z",
               "language": "JavaScript",
               "topics": [
                 "antigravity",
@@ -440,15 +446,15 @@
                 "skills",
                 "zed-extension"
               ],
-              "summary": "把工具输出隔离到沙箱并用 SQLite 全文检索，省掉九成上下文占用，长会话容易爆窗的 Claude Code 用户值得装。",
+              "summary": "本地插件把工具输出隔离到沙箱和 SQLite FTS5 里，只把检索结果塞回上下文，号称省 99% token，适合长会话、大仓库里被上下文爆掉的 Claude Code 用户。",
               "score": 88
             },
             {
               "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
               "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-              "stars": 164088,
-              "forks": 17222,
-              "delta": 2914,
+              "stars": 164132,
+              "forks": 17232,
+              "delta": 2958,
               "velocity": null,
               "age_days": null,
               "created_at": "2025-11-30T11:36:31Z",
@@ -481,9 +487,9 @@
             {
               "full_name": "JuneYaooo/rea-video",
               "url": "https://github.com/JuneYaooo/rea-video",
-              "stars": 19349,
-              "forks": 2754,
-              "delta": 2124,
+              "stars": 19386,
+              "forks": 2756,
+              "delta": 2161,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-10-29T16:15:01Z",
@@ -515,9 +521,9 @@
             {
               "full_name": "emilkowalski/skills",
               "url": "https://github.com/emilkowalski/skills",
-              "stars": 65600,
-              "forks": 3966,
-              "delta": 1782,
+              "stars": 65676,
+              "forks": 3974,
+              "delta": 1858,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-03-16T13:52:31Z",
@@ -537,9 +543,9 @@
             {
               "full_name": "clipy-recorder/clipy",
               "url": "https://github.com/clipy-recorder/clipy",
-              "stars": 3960,
-              "forks": 4790,
-              "delta": 1745,
+              "stars": 3966,
+              "forks": 4789,
+              "delta": 1751,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-11-22T16:08:49Z",
@@ -573,13 +579,13 @@
             {
               "full_name": "DeadInternetStudios/100x-engineer-skill",
               "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-              "stars": 7299,
+              "stars": 7337,
               "forks": 534,
-              "delta": 1703,
+              "delta": 1741,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-11-23T11:06:07Z",
-              "pushed_at": "2026-12-14T22:52:48Z",
+              "pushed_at": "2026-12-15T23:25:45Z",
               "language": "JavaScript",
               "topics": [
                 "agent-skill",
@@ -603,15 +609,15 @@
                 "verification",
                 "windsurf"
               ],
-              "summary": "前 Cursor 工程师做的技能，把 prompt 转成带形式化验证的代码，主打代码审查环节，噱头大于实测，建议先小项目试。",
-              "score": 50
+              "summary": "前 Cursor 工程师做的编码 Skill，主打把提示词变成带形式化验证的生产级代码，但验证能力与真实收益缺乏公开证据，更像营销包装，建议观望。",
+              "score": 47
             },
             {
               "full_name": "arjun988/blender-skills",
               "url": "https://github.com/arjun988/blender-skills",
-              "stars": 8065,
-              "forks": 676,
-              "delta": 1662,
+              "stars": 8116,
+              "forks": 679,
+              "delta": 1713,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-07-05T08:36:06Z",
@@ -631,18 +637,18 @@
                 "mcp"
               ],
               "summary": "94 个 Blender 专用技能经 MCP 接入 Claude Code/Cursor，覆盖从 blockout 到引擎导出的完整 3D 流程。适合用 agent 辅助做游戏资产的 3D 美术和独立开发者，但需先配好 Blender MCP。",
-              "score": 56
+              "score": 57
             },
             {
               "full_name": "erkamyaman/rust-anything",
               "url": "https://github.com/erkamyaman/rust-anything",
-              "stars": 16893,
-              "forks": 1438,
-              "delta": 1588,
+              "stars": 16921,
+              "forks": 1439,
+              "delta": 1616,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-11-16T12:10:36Z",
-              "pushed_at": "2026-12-15T19:12:42Z",
+              "pushed_at": "2026-12-15T19:35:51Z",
               "language": "Rust",
               "topics": [
                 "agent-skills",
@@ -666,15 +672,15 @@
                 "rust",
                 "typescript"
               ],
-              "summary": "把 TS、Python、Go 等应用逐模块重写成 Rust，每步与原版对照校验，适合有性能诉求但不敢整体重写的团队。",
-              "score": 55
+              "summary": "把 TS/Python/Go/Java 等应用逐模块迁到 Rust，每步对照原实现做等价校验，适合有明确性能或内存诉求、愿意承担迁移成本的团队。",
+              "score": 59
             },
             {
               "full_name": "obsidianmd/obsidian-skills",
               "url": "https://github.com/obsidianmd/obsidian-skills",
-              "stars": 58919,
-              "forks": 4091,
-              "delta": 1517,
+              "stars": 58937,
+              "forks": 4095,
+              "delta": 1535,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-01-02T21:45:11Z",
@@ -724,13 +730,13 @@
             {
               "full_name": "elementalsouls/Claude-BugHunter",
               "url": "https://github.com/elementalsouls/Claude-BugHunter",
-              "stars": 38632,
-              "forks": 3605,
-              "delta": 31933,
+              "stars": 38699,
+              "forks": 3610,
+              "delta": 32000,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-05-05T11:22:32Z",
-              "pushed_at": "2026-12-15T08:36:40Z",
+              "pushed_at": "2026-12-15T23:46:05Z",
               "language": "Python",
               "topics": [
                 "ai-security",
@@ -750,19 +756,19 @@
                 "security-tools",
                 "web-security"
               ],
-              "summary": "85 个技能加 681 条公开漏洞报告模式，覆盖 24 类漏洞，给做渗透测试和赏金挖洞的安全从业者用，普通开发者用不上。",
-              "score": 88
+              "summary": "面向渗透测试的 Skill 包，87 个技能、17 个斜杠命令、681 条已披露漏洞模式覆盖 24 类漏洞，适合做外网红队和赏金猎人的安全工程师。",
+              "score": 91
             },
             {
               "full_name": "obra/superpowers",
               "url": "https://github.com/obra/superpowers",
-              "stars": 338400,
-              "forks": 30200,
-              "delta": 20236,
+              "stars": 338497,
+              "forks": 30206,
+              "delta": 20333,
               "velocity": null,
               "age_days": null,
               "created_at": "2025-10-09T19:45:18Z",
-              "pushed_at": "2026-12-12T00:33:23Z",
+              "pushed_at": "2026-12-15T23:21:03Z",
               "language": "Shell",
               "topics": [
                 "ai",
@@ -774,15 +780,15 @@
                 "subagent-driven-development",
                 "superpowers"
               ],
-              "summary": "一套 agent 技能框架与开发方法论，用子代理驱动头脑风暴到交付全流程；适合想把 Claude Code 工作流标准化的团队，但需接受其约定。",
-              "score": 75
+              "summary": "obra 的 Agent 技能框架与开发方法论，用子代理驱动头脑风暴、编码、评审全流程，纯 Shell 易装，适合想把 Claude Code 工作流标准化的团队。",
+              "score": 79
             },
             {
               "full_name": "mvanhorn/last30days-skill",
               "url": "https://github.com/mvanhorn/last30days-skill",
-              "stars": 84721,
-              "forks": 7683,
-              "delta": 16917,
+              "stars": 84772,
+              "forks": 7694,
+              "delta": 16968,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-01-23T20:37:37Z",
@@ -816,13 +822,13 @@
             {
               "full_name": "pbakaus/impeccable",
               "url": "https://github.com/pbakaus/impeccable",
-              "stars": 126881,
-              "forks": 7743,
-              "delta": 15980,
+              "stars": 126941,
+              "forks": 7749,
+              "delta": 16040,
               "velocity": null,
               "age_days": null,
               "created_at": "2025-11-16T01:52:04Z",
-              "pushed_at": "2026-12-15T19:08:45Z",
+              "pushed_at": "2026-12-15T23:11:49Z",
               "language": "Rust",
               "topics": [
                 "agent-skills",
@@ -831,19 +837,19 @@
                 "design",
                 "slop"
               ],
-              "summary": "给编码 agent 一套设计词汇，用 polish、critique、audit 等指令驱动改稿，专治 AI 生成的千篇一律界面，前端开发者可直接用。",
-              "score": 72
+              "summary": "给编码 agent 装一套设计词汇表，用 polish、bolder、critique 等指令驱动改稿与审查，专治 AI 生成界面的廉价感，适合做前端又嫌 agent 审美差的开发者。",
+              "score": 71
             },
             {
               "full_name": "cathrynlavery/diagram-design",
               "url": "https://github.com/cathrynlavery/diagram-design",
-              "stars": 82287,
-              "forks": 5681,
-              "delta": 14839,
+              "stars": 82319,
+              "forks": 5682,
+              "delta": 14871,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-04-16T18:01:16Z",
-              "pushed_at": "2026-12-14T10:47:14Z",
+              "pushed_at": "2026-12-15T23:50:50Z",
               "language": "HTML",
               "topics": [
                 "agent-skills",
@@ -855,15 +861,15 @@
                 "mermaid",
                 "svg"
               ],
-              "summary": "54 种图表类型的自包含 HTML+SVG 设计规范，替代 Mermaid 的默认丑图；需要给文档、方案配图的人可直接调用，无需额外渲染环境。",
+              "summary": "54 种图表类型的技能包，输出自包含 HTML+SVG，绕开 Mermaid 的粗糙观感，适合需要把架构图、流程图做成可交付成品的工程师。",
               "score": 67
             },
             {
               "full_name": "cloudflare/security-audit-skill",
               "url": "https://github.com/cloudflare/security-audit-skill",
-              "stars": 87941,
-              "forks": 6242,
-              "delta": 14571,
+              "stars": 87994,
+              "forks": 6244,
+              "delta": 14624,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-06-18T14:08:44Z",
@@ -876,9 +882,9 @@
             {
               "full_name": "lemomo-ai/lemo-opuscar",
               "url": "https://github.com/lemomo-ai/lemo-opuscar",
-              "stars": 30004,
-              "forks": 3978,
-              "delta": 13122,
+              "stars": 30044,
+              "forks": 3987,
+              "delta": 13162,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-09-26T10:10:41Z",
@@ -912,9 +918,9 @@
             {
               "full_name": "anthropics/skills",
               "url": "https://github.com/anthropics/skills",
-              "stars": 208371,
-              "forks": 24406,
-              "delta": 12875,
+              "stars": 208423,
+              "forks": 24409,
+              "delta": 12927,
               "velocity": null,
               "age_days": null,
               "created_at": "2025-09-22T15:53:31Z",
@@ -924,14 +930,14 @@
                 "agent-skills"
               ],
               "summary": "Anthropic 官方 Agent Skills 公开仓库，提供可直接安装的技能范例与规范参考，适合想弄清技能怎么写、怎么装、怎么复用的 Claude Code 用户。",
-              "score": 55
+              "score": 54
             },
             {
               "full_name": "blader/humanizer",
               "url": "https://github.com/blader/humanizer",
-              "stars": 81075,
-              "forks": 6442,
-              "delta": 11500,
+              "stars": 81128,
+              "forks": 6447,
+              "delta": 11553,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-01-18T05:30:15Z",
@@ -958,9 +964,9 @@
             {
               "full_name": "kajisho5/ffmpeg-skill",
               "url": "https://github.com/kajisho5/ffmpeg-skill",
-              "stars": 16959,
-              "forks": 1291,
-              "delta": 10908,
+              "stars": 16996,
+              "forks": 1294,
+              "delta": 10945,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-09-03T14:33:38Z",
@@ -1010,13 +1016,13 @@
             {
               "full_name": "morluto/rea",
               "url": "https://github.com/morluto/rea",
-              "stars": 500390,
-              "forks": 120032,
+              "stars": 500568,
+              "forks": 120041,
               "delta": null,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-04-14T00:51:32Z",
-              "pushed_at": "2026-12-15T19:26:15Z",
+              "pushed_at": "2026-12-16T00:01:06Z",
               "language": "TypeScript",
               "topics": [
                 "agent-skills",
@@ -1040,19 +1046,19 @@
                 "touhou",
                 "typescript"
               ],
-              "summary": "逆向工程技能包，从 App 行为到原生二进制都能拆解，适合做安全研究、协议分析或兼容性排查的开发者。",
-              "score": 90
+              "summary": "面向 agent 的逆向工程工具箱，覆盖应用行为到原生二进制分析，能力硬核但门槛高、合规风险大，只适合安全研究与逆向从业者。",
+              "score": 85
             },
             {
               "full_name": "affaan-m/ECC",
               "url": "https://github.com/affaan-m/ECC",
-              "stars": 323357,
-              "forks": 47297,
+              "stars": 323473,
+              "forks": 47311,
               "delta": null,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-01-18T00:51:51Z",
-              "pushed_at": "2026-12-15T13:35:58Z",
+              "pushed_at": "2026-12-15T20:42:37Z",
               "language": "JavaScript",
               "topics": [
                 "ai-agents",
@@ -1064,14 +1070,14 @@
                 "mcp",
                 "productivity"
               ],
-              "summary": "给 Claude Code 等 agent 加记忆、技能与安全护栏的性能优化框架，想长期跑 agent 的团队值得一试，但配置成本不低。",
-              "score": 82
+              "summary": "给 Claude Code 等 agent 加装技能、记忆、安全与研究流程的 harness 优化层，想系统性提升 agent 干活质量的团队可以试，但配置成本不低。",
+              "score": 81
             },
             {
               "full_name": "DietrichGebert/ponytail",
               "url": "https://github.com/DietrichGebert/ponytail",
-              "stars": 213801,
-              "forks": 12684,
+              "stars": 213916,
+              "forks": 12697,
               "delta": null,
               "velocity": null,
               "age_days": null,
@@ -1096,8 +1102,8 @@
             {
               "full_name": "Graphify-Labs/graphify",
               "url": "https://github.com/Graphify-Labs/graphify",
-              "stars": 161315,
-              "forks": 15571,
+              "stars": 161386,
+              "forks": 15577,
               "delta": null,
               "velocity": null,
               "age_days": null,
@@ -1132,13 +1138,13 @@
             {
               "full_name": "garrytan/gstack",
               "url": "https://github.com/garrytan/gstack",
-              "stars": 144178,
-              "forks": 21407,
+              "stars": 144208,
+              "forks": 21410,
               "delta": null,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-03-11T21:22:45Z",
-              "pushed_at": "2026-12-15T19:09:10Z",
+              "pushed_at": "2026-12-16T00:00:37Z",
               "language": "TypeScript",
               "topics": [
                 "agent-skills",
@@ -1147,19 +1153,19 @@
                 "code-review",
                 "codex"
               ],
-              "summary": "给 agent 写的代码加评审、QA、危险命令拦截和带证据的 PR，解决「AI 代码不敢合」的痛点，团队协作场景实用。",
-              "score": 65
+              "summary": "给 agent 写的代码加审查、QA、危险命令拦截和带证据的 PR，直击「不敢合并 AI 代码」的痛点，适合把 agent 接入真实交付流程的团队。",
+              "score": 64
             },
             {
               "full_name": "Leonxlnx/taste-skill",
               "url": "https://github.com/Leonxlnx/taste-skill",
-              "stars": 129606,
-              "forks": 8793,
+              "stars": 129669,
+              "forks": 8799,
               "delta": null,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-02-19T21:44:05Z",
-              "pushed_at": "2026-12-15T16:03:03Z",
+              "pushed_at": "2026-12-15T23:52:01Z",
               "language": "JavaScript",
               "topics": [
                 "agent-skills",
@@ -1174,14 +1180,14 @@
                 "ui-design",
                 "web-design"
               ],
-              "summary": "给编码 agent 补审美：艺术指导、参考图和浏览器验收，专治 AI 生成网页千篇一律，做前端和落地页的人适用。",
-              "score": 63
+              "summary": "用美术方向、参考图和浏览器校验替代通用 AI 页面，让 agent 产出有设计感的落地页，适合独立开发者和做营销页的前端。",
+              "score": 62
             },
             {
               "full_name": "addyosmani/agent-skills",
               "url": "https://github.com/addyosmani/agent-skills",
-              "stars": 124939,
-              "forks": 13023,
+              "stars": 125006,
+              "forks": 13035,
               "delta": null,
               "velocity": null,
               "age_days": null,
@@ -1202,13 +1208,13 @@
             {
               "full_name": "paperclipai/paperclip",
               "url": "https://github.com/paperclipai/paperclip",
-              "stars": 122138,
-              "forks": 20414,
+              "stars": 122185,
+              "forks": 20419,
               "delta": null,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-03-02T15:01:51Z",
-              "pushed_at": "2026-12-15T19:25:35Z",
+              "pushed_at": "2026-12-16T00:01:50Z",
               "language": "TypeScript",
               "topics": [
                 "acpx",
@@ -1232,14 +1238,14 @@
                 "project-management",
                 "workflow-automation"
               ],
-              "summary": "开源的多 agent 工作台，统一调度、治理和监控团队里的 agent 任务，适合已有多 agent 并行需求的工程团队。",
-              "score": 59
+              "summary": "开源的多 agent 工作台，统一编排、治理和调度团队里的 agent 任务，适合已经在跑多个 agent 需要集中管理的团队，个人用户偏重。",
+              "score": 57
             },
             {
               "full_name": "nexu-io/open-design",
               "url": "https://github.com/nexu-io/open-design",
-              "stars": 112336,
-              "forks": 12611,
+              "stars": 112353,
+              "forks": 12612,
               "delta": null,
               "velocity": null,
               "age_days": null,
@@ -1274,8 +1280,8 @@
             {
               "full_name": "tt-a1i/archify",
               "url": "https://github.com/tt-a1i/archify",
-              "stars": 110836,
-              "forks": 7606,
+              "stars": 110946,
+              "forks": 7617,
               "delta": null,
               "velocity": null,
               "age_days": null,
@@ -1331,10 +1337,10 @@
           {
             "full_name": "Misakago/langcore-live2d-studio",
             "url": "https://github.com/Misakago/langcore-live2d-studio",
-            "stars": 3426,
+            "stars": 3440,
             "forks": 389,
             "delta": null,
-            "velocity": 489.42857142857144,
+            "velocity": 491.42857142857144,
             "age_days": 7,
             "created_at": "2026-12-09T12:17:22Z",
             "pushed_at": "2026-12-15T15:01:01Z",
@@ -1365,10 +1371,10 @@
           {
             "full_name": "maobao-ai/banana3-25d-parallax",
             "url": "https://github.com/maobao-ai/banana3-25d-parallax",
-            "stars": 1279,
-            "forks": 128,
+            "stars": 1293,
+            "forks": 129,
             "delta": null,
-            "velocity": 213.16666666666666,
+            "velocity": 215.5,
             "age_days": 6,
             "created_at": "2026-12-09T16:31:18Z",
             "pushed_at": "2026-12-15T15:16:31Z",
@@ -1392,13 +1398,13 @@
           {
             "full_name": "O2eg/prompt-and-agent-engineering",
             "url": "https://github.com/O2eg/prompt-and-agent-engineering",
-            "stars": 759,
+            "stars": 768,
             "forks": 7,
             "delta": null,
-            "velocity": 151.8,
+            "velocity": 153.6,
             "age_days": 5,
             "created_at": "2026-12-10T21:52:25Z",
-            "pushed_at": "2026-12-15T18:58:38Z",
+            "pushed_at": "2026-12-15T22:03:49Z",
             "language": "Python",
             "topics": [
               "agent-skills",
@@ -1412,16 +1418,16 @@
               "spec-driven-development",
               "textbook"
             ],
-            "summary": "从提示词编写、评测到 spec 驱动开发与代码审查的实操教材，适合想系统提升 agent 编码工作流的开发者当参考书。",
-            "score": 64
+            "summary": "从提示词编写评估到 spec 驱动开发与代码审查的实战教程，内容偏方法论而非工具，适合想系统补齐 agent 工程认知的开发者。",
+            "score": 61
           },
           {
             "full_name": "Jaksenc/icon-design",
             "url": "https://github.com/Jaksenc/icon-design",
-            "stars": 869,
+            "stars": 873,
             "forks": 50,
             "delta": null,
-            "velocity": 144.83333333333334,
+            "velocity": 145.5,
             "age_days": 6,
             "created_at": "2026-12-09T23:07:50Z",
             "pushed_at": "2026-12-09T23:07:57Z",
@@ -1441,10 +1447,10 @@
           {
             "full_name": "Intelfy-Co/virality-skills",
             "url": "https://github.com/Intelfy-Co/virality-skills",
-            "stars": 545,
-            "forks": 35,
+            "stars": 549,
+            "forks": 36,
             "delta": null,
-            "velocity": 109,
+            "velocity": 109.8,
             "age_days": 5,
             "created_at": "2026-12-11T05:19:36Z",
             "pushed_at": "2026-12-14T04:13:10Z",
@@ -1487,13 +1493,13 @@
             {
               "full_name": "googleapis/mcp-toolbox",
               "url": "https://github.com/googleapis/mcp-toolbox",
-              "stars": 17260,
-              "forks": 1860,
-              "delta": 14,
+              "stars": 17261,
+              "forks": 1862,
+              "delta": 15,
               "velocity": null,
               "age_days": null,
               "created_at": "2024-06-07T20:52:54Z",
-              "pushed_at": "2026-12-15T19:10:50Z",
+              "pushed_at": "2026-12-16T00:00:07Z",
               "language": "Go",
               "topics": [
                 "agent",
@@ -1517,15 +1523,34 @@
                 "spanner",
                 "tidb"
               ],
-              "summary": "Google 官方数据库 MCP 服务器，统一接入 BigQuery、Postgres 等十余种库，让 agent 安全执行查询，后端开发者可直接装。",
-              "score": 97
+              "summary": "谷歌官方数据库 MCP 服务，用自然语言查 BigQuery、Postgres、ClickHouse 等，省去手写 SQL，适合做数据分析的开发者。",
+              "score": 96
+            },
+            {
+              "full_name": "neka-nat/freecad-mcp",
+              "url": "https://github.com/neka-nat/freecad-mcp",
+              "stars": 3748,
+              "forks": 445,
+              "delta": 14,
+              "velocity": null,
+              "age_days": null,
+              "created_at": "2023-11-25T08:46:42Z",
+              "pushed_at": "2026-12-14T02:56:03Z",
+              "language": "Python",
+              "topics": [
+                "claude",
+                "freecad",
+                "mcp"
+              ],
+              "summary": "让 Claude 通过 MCP 直接建模、改参数、导出 FreeCAD 模型，适合用 AI 辅助 CAD 建模的机械与硬件工程师。",
+              "score": 84
             },
             {
               "full_name": "INSANE0777/Awwwards-mcp",
               "url": "https://github.com/INSANE0777/Awwwards-mcp",
-              "stars": 1223,
+              "stars": 1224,
               "forks": 84,
-              "delta": 12,
+              "delta": 13,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-09-18T10:57:09Z",
@@ -1545,33 +1570,14 @@
                 "web-design"
               ],
               "summary": "给编码 agent 提供获奖网站的设计参考与截图检索，做前端时能直接拉设计灵感，适合需要快速出好看页面的开发者。",
-              "score": 76
-            },
-            {
-              "full_name": "neka-nat/freecad-mcp",
-              "url": "https://github.com/neka-nat/freecad-mcp",
-              "stars": 3745,
-              "forks": 445,
-              "delta": 11,
-              "velocity": null,
-              "age_days": null,
-              "created_at": "2023-11-25T08:46:42Z",
-              "pushed_at": "2026-12-14T02:56:03Z",
-              "language": "Python",
-              "topics": [
-                "claude",
-                "freecad",
-                "mcp"
-              ],
-              "summary": "让 Claude 通过 MCP 直接建模、改参数、导出 FreeCAD 模型，适合用 AI 辅助 CAD 建模的机械与硬件工程师。",
-              "score": 73
+              "score": 75
             },
             {
               "full_name": "southleft/figma-console-mcp",
               "url": "https://github.com/southleft/figma-console-mcp",
-              "stars": 3607,
+              "stars": 3608,
               "forks": 324,
-              "delta": 11,
+              "delta": 12,
               "velocity": null,
               "age_days": null,
               "created_at": "2025-10-05T16:28:53Z",
@@ -1591,9 +1597,9 @@
             {
               "full_name": "samanhappy/mcphub",
               "url": "https://github.com/samanhappy/mcphub",
-              "stars": 2902,
+              "stars": 2904,
               "forks": 438,
-              "delta": 10,
+              "delta": 12,
               "velocity": null,
               "age_days": null,
               "created_at": "2025-03-31T07:39:22Z",
@@ -1607,14 +1613,37 @@
                 "mcp-server"
               ],
               "summary": "自托管 MCP 网关，把多个 MCP 服务器聚合、路由并统一管控，适合本地装了一堆 MCP 想集中管理的重度用户。",
-              "score": 73
+              "score": 79
+            },
+            {
+              "full_name": "tolkonepiu/best-of-mcp-servers",
+              "url": "https://github.com/tolkonepiu/best-of-mcp-servers",
+              "stars": 331,
+              "forks": 719,
+              "delta": 12,
+              "velocity": null,
+              "age_days": null,
+              "created_at": "2025-08-01T20:32:12Z",
+              "pushed_at": "2026-12-15T23:07:35Z",
+              "language": "",
+              "topics": [
+                "ai",
+                "awesome",
+                "awesome-list",
+                "collection",
+                "lists",
+                "mcp",
+                "mcp-server"
+              ],
+              "summary": "每周更新的 MCP 服务器排行榜，按类别和热度筛选，适合想快速找可用 MCP 工具的人，但只是索引，本身不能安装。",
+              "score": 67
             },
             {
               "full_name": "alisaitteke/photoshop-mcp",
               "url": "https://github.com/alisaitteke/photoshop-mcp",
-              "stars": 1112,
+              "stars": 1113,
               "forks": 97,
-              "delta": 10,
+              "delta": 11,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-01-26T23:43:40Z",
@@ -1646,34 +1675,68 @@
               "score": 68
             },
             {
-              "full_name": "tolkonepiu/best-of-mcp-servers",
-              "url": "https://github.com/tolkonepiu/best-of-mcp-servers",
-              "stars": 329,
-              "forks": 718,
+              "full_name": "ahujasid/ableton-mcp",
+              "url": "https://github.com/ahujasid/ableton-mcp",
+              "stars": 3582,
+              "forks": 492,
               "delta": 10,
               "velocity": null,
               "age_days": null,
-              "created_at": "2025-08-01T20:32:12Z",
-              "pushed_at": "2026-12-15T18:27:08Z",
-              "language": "",
+              "created_at": "2025-03-19T17:00:09Z",
+              "pushed_at": "2026-11-28T11:22:47Z",
+              "language": "Python",
               "topics": [
+                "ableton",
                 "ai",
-                "awesome",
-                "awesome-list",
-                "collection",
-                "lists",
+                "claude",
+                "daw",
+                "generative-ai",
+                "llm",
                 "mcp",
-                "mcp-server"
+                "model-context-protocol",
+                "music",
+                "python"
               ],
-              "summary": "每周更新的 MCP 服务器排行榜，按活跃度分类排序，适合想快速筛选可用 MCP 工具、避免逐个翻仓库的开发者。",
-              "score": 67
+              "summary": "通过 MCP 让任意 LLM 操控 Ableton Live 建轨、排片段、编曲，适合想用自然语言快速出音乐草稿的制作人。",
+              "score": 49
+            },
+            {
+              "full_name": "AminForou/mcp-gsc",
+              "url": "https://github.com/AminForou/mcp-gsc",
+              "stars": 2417,
+              "forks": 314,
+              "delta": 10,
+              "velocity": null,
+              "age_days": null,
+              "created_at": "2025-03-14T01:35:38Z",
+              "pushed_at": "2026-12-09T17:04:21Z",
+              "language": "Python",
+              "topics": [
+                "chatgpt-plugin",
+                "chatgpt-seo",
+                "claude",
+                "claude-code",
+                "claude-desktop",
+                "claude-plugin",
+                "google-search-console",
+                "google-search-console-api",
+                "google-search-console-mcp",
+                "grok-bot",
+                "mcp",
+                "mcp-server",
+                "search-analytics",
+                "seo",
+                "technical-seo"
+              ],
+              "summary": "把 Google Search Console 数据接入 Claude，直接问排名、点击和索引问题，适合做 SEO 的运营和站长，需自备 GSC 凭据。",
+              "score": 58
             },
             {
               "full_name": "modelcontextprotocol/inspector",
               "url": "https://github.com/modelcontextprotocol/inspector",
-              "stars": 11489,
+              "stars": 11490,
               "forks": 1611,
-              "delta": 8,
+              "delta": 9,
               "velocity": null,
               "age_days": null,
               "created_at": "2024-10-03T21:47:42Z",
@@ -1689,52 +1752,6 @@
               ],
               "summary": "官方 MCP 调试器，带 TUI 和 Web 界面，可交互测试工具调用与协议握手，自己写 MCP 服务器时必备。",
               "score": 62
-            },
-            {
-              "full_name": "homeassistant-ai/ha-mcp",
-              "url": "https://github.com/homeassistant-ai/ha-mcp",
-              "stars": 8449,
-              "forks": 504,
-              "delta": 8,
-              "velocity": null,
-              "age_days": null,
-              "created_at": "2025-09-14T13:23:45Z",
-              "pushed_at": "2026-12-15T18:20:42Z",
-              "language": "Python",
-              "topics": [
-                "ai",
-                "claude",
-                "hacs",
-                "home-assistant",
-                "home-automation",
-                "llm",
-                "mcp",
-                "model-context-protocol"
-              ],
-              "summary": "让 Claude 等助手直接读写 Home Assistant 实体与自动化，智能家居用户可用自然语言配置场景，需已有 HA 实例。",
-              "score": 58
-            },
-            {
-              "full_name": "BrowserMCP/mcp",
-              "url": "https://github.com/BrowserMCP/mcp",
-              "stars": 7496,
-              "forks": 616,
-              "delta": 8,
-              "velocity": null,
-              "age_days": null,
-              "created_at": "2025-03-28T02:01:22Z",
-              "pushed_at": "2026-11-12T16:35:15Z",
-              "language": "TypeScript",
-              "topics": [
-                "browser-automation",
-                "browser-extension",
-                "claude",
-                "cursor",
-                "mcp",
-                "mcp-server"
-              ],
-              "summary": "通过浏览器扩展让 agent 操控真实浏览器，复用登录态和页面上下文，适合网页自动化与抓取场景。",
-              "score": 40
             }
           ]
         },
@@ -1755,9 +1772,9 @@
             {
               "full_name": "openai/mcpfs",
               "url": "https://github.com/openai/mcpfs",
-              "stars": 3987,
+              "stars": 3998,
               "forks": 226,
-              "delta": 684,
+              "delta": 695,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-12-01T22:52:12Z",
@@ -1770,9 +1787,9 @@
             {
               "full_name": "EL4CTEO/rust-blender-mcp",
               "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-              "stars": 1513,
+              "stars": 1516,
               "forks": 114,
-              "delta": 505,
+              "delta": 508,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-12-03T19:33:16Z",
@@ -1801,9 +1818,9 @@
             {
               "full_name": "andrewngcanton-gif/MCP-SuperAssistant-G",
               "url": "https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G",
-              "stars": 900,
+              "stars": 903,
               "forks": 85,
-              "delta": 238,
+              "delta": 241,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-11-25T00:19:47Z",
@@ -1834,9 +1851,9 @@
             {
               "full_name": "googlecolab/colab-mcp",
               "url": "https://github.com/googlecolab/colab-mcp",
-              "stars": 1924,
-              "forks": 322,
-              "delta": 213,
+              "stars": 1929,
+              "forks": 323,
+              "delta": 218,
               "velocity": null,
               "age_days": null,
               "created_at": "2025-10-24T18:38:59Z",
@@ -1844,50 +1861,14 @@
               "language": "Python",
               "topics": [],
               "summary": "官方出品的 Colab MCP，让 Agent 直接操作云端笔记本跑代码，适合需要远程算力做数据分析的开发者。",
-              "score": 45
-            },
-            {
-              "full_name": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
-              "url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills",
-              "stars": 11938,
-              "forks": 420,
-              "delta": 175,
-              "velocity": null,
-              "age_days": null,
-              "created_at": "2026-08-29T23:37:01Z",
-              "pushed_at": "2026-12-03T00:16:30Z",
-              "language": "Shell",
-              "topics": [
-                "ai-seo",
-                "ai-visibility",
-                "backlinks",
-                "claude",
-                "claude-code",
-                "claude-skills",
-                "dataforseo",
-                "generative-engine-optimization",
-                "geo",
-                "geo-mcp",
-                "keyword-research",
-                "llm-seo",
-                "mcp",
-                "mcp-server",
-                "open-source-seo",
-                "rank-tracking",
-                "seo",
-                "seo-audit",
-                "seo-mcp",
-                "seo-mcp-server"
-              ],
-              "summary": "通过 Ryze MCP 做 SEO 审计、关键词和排名追踪的 Claude 技能集，功能依赖第三方付费数据源，适合做 SEO 的运营者。",
-              "score": 51
+              "score": 46
             },
             {
               "full_name": "21st-dev/magic-mcp",
               "url": "https://github.com/21st-dev/magic-mcp",
-              "stars": 7054,
-              "forks": 606,
-              "delta": 142,
+              "stars": 7058,
+              "forks": 607,
+              "delta": 146,
               "velocity": null,
               "age_days": null,
               "created_at": "2025-02-19T13:17:50Z",
@@ -1904,14 +1885,33 @@
                 "ui-components"
               ],
               "summary": "在编辑器里搜索上万 React/Tailwind 组件并让 AI 生成 UI，省去切浏览器找模板，适合做前端界面快速搭原型的 Cursor/Claude Code 用户。",
-              "score": 59
+              "score": 61
+            },
+            {
+              "full_name": "Coding-Solo/godot-mcp",
+              "url": "https://github.com/Coding-Solo/godot-mcp",
+              "stars": 7098,
+              "forks": 576,
+              "delta": 137,
+              "velocity": null,
+              "age_days": null,
+              "created_at": "2025-02-26T21:58:45Z",
+              "pushed_at": "2026-04-16T23:37:00Z",
+              "language": "JavaScript",
+              "topics": [
+                "ai",
+                "godot",
+                "mcp"
+              ],
+              "summary": "让 agent 启动 Godot 编辑器、跑项目并抓调试输出，做游戏开发时能自动验证改动，但已半年未更新，需留意兼容性。",
+              "score": 38
             },
             {
               "full_name": "figma/mcp-server-guide",
               "url": "https://github.com/figma/mcp-server-guide",
-              "stars": 2635,
+              "stars": 2636,
               "forks": 269,
-              "delta": 135,
+              "delta": 136,
               "velocity": null,
               "age_days": null,
               "created_at": "2025-08-05T09:28:24Z",
@@ -1919,7 +1919,7 @@
               "language": "Python",
               "topics": [],
               "summary": "Figma 官方 MCP 接入指南，说明如何把设计稿上下文交给 agent，做前端还原时能省去手动抄样式。",
-              "score": 59
+              "score": 60
             },
             {
               "full_name": "xpzouying/xiaohongshu-mcp",
@@ -1938,37 +1938,18 @@
                 "xiaohongshu-mcp"
               ],
               "summary": "让 agent 直接操作小红书的 MCP，可发笔记、搜内容、看数据，适合做内容运营或自动化的中文用户，注意账号风控。",
-              "score": 62
-            },
-            {
-              "full_name": "Coding-Solo/godot-mcp",
-              "url": "https://github.com/Coding-Solo/godot-mcp",
-              "stars": 7090,
-              "forks": 576,
-              "delta": 129,
-              "velocity": null,
-              "age_days": null,
-              "created_at": "2025-02-26T21:58:45Z",
-              "pushed_at": "2026-04-16T23:37:00Z",
-              "language": "JavaScript",
-              "topics": [
-                "ai",
-                "godot",
-                "mcp"
-              ],
-              "summary": "让 agent 启动 Godot 编辑器、跑项目并抓调试输出，做游戏开发时能自动验证改动，但已半年未更新，需留意兼容性。",
-              "score": 36
+              "score": 63
             },
             {
               "full_name": "mixelpixx/KiCAD-MCP-Server",
               "url": "https://github.com/mixelpixx/KiCAD-MCP-Server",
-              "stars": 3953,
+              "stars": 3956,
               "forks": 520,
-              "delta": 102,
+              "delta": 105,
               "velocity": null,
               "age_days": null,
               "created_at": "2025-04-26T13:56:18Z",
-              "pushed_at": "2026-12-15T19:24:11Z",
+              "pushed_at": "2026-12-15T21:27:11Z",
               "language": "Python",
               "topics": [
                 "ai",
@@ -1986,8 +1967,32 @@
                 "python",
                 "typescript"
               ],
-              "summary": "让 Claude 直接操作 KiCAD 做原理图和 PCB 设计，硬件工程师可用自然语言改板，但需本地装好 KiCAD 环境。",
-              "score": 56
+              "summary": "让 Claude 直接操作 KiCAD 画原理图和 PCB，硬件工程师可用自然语言改电路，但需本地装 KiCAD，门槛偏高。",
+              "score": 55
+            },
+            {
+              "full_name": "homeassistant-ai/ha-mcp",
+              "url": "https://github.com/homeassistant-ai/ha-mcp",
+              "stars": 8451,
+              "forks": 504,
+              "delta": 95,
+              "velocity": null,
+              "age_days": null,
+              "created_at": "2025-09-14T13:23:45Z",
+              "pushed_at": "2026-12-15T21:53:26Z",
+              "language": "Python",
+              "topics": [
+                "ai",
+                "claude",
+                "hacs",
+                "home-assistant",
+                "home-automation",
+                "llm",
+                "mcp",
+                "model-context-protocol"
+              ],
+              "summary": "让 AI 助手读写 Home Assistant 实体和自动化，语音或对话即可调灯控温，适合已部署 HA 的智能家居玩家。",
+              "score": 59
             }
           ]
         },
@@ -2008,9 +2013,9 @@
             {
               "full_name": "helloHub1212/dsh-windows-mcp",
               "url": "https://github.com/helloHub1212/dsh-windows-mcp",
-              "stars": 3781,
+              "stars": 3782,
               "forks": 26,
-              "delta": 2410,
+              "delta": 2411,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-10-11T02:20:53Z",
@@ -2030,33 +2035,11 @@
               "score": 78
             },
             {
-              "full_name": "CursorTouch/Windows-MCP",
-              "url": "https://github.com/CursorTouch/Windows-MCP",
-              "stars": 12954,
-              "forks": 1386,
-              "delta": 1223,
-              "velocity": null,
-              "age_days": null,
-              "created_at": "2025-05-13T02:27:53Z",
-              "pushed_at": "2026-12-14T16:34:39Z",
-              "language": "Python",
-              "topics": [
-                "ai",
-                "desktop",
-                "mcp",
-                "tools",
-                "windows",
-                "windows-automation"
-              ],
-              "summary": "让 agent 直接操作 Windows 桌面：点击、输入、截图、开应用，适合做桌面自动化和 GUI 测试，Python 实现、维护活跃。",
-              "score": 73
-            },
-            {
               "full_name": "irinabuht12-oss/google-ads-meta-ads-mcp",
               "url": "https://github.com/irinabuht12-oss/google-ads-meta-ads-mcp",
-              "stars": 9133,
+              "stars": 9160,
               "forks": 376,
-              "delta": 1214,
+              "delta": 1241,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-04-06T04:41:14Z",
@@ -2085,14 +2068,36 @@
                 "remote-mcp"
               ],
               "summary": "托管式广告 MCP，聚合 Google Ads、Meta Ads、GA4 和 Search Console，OAuth 免密钥，适合投手用 AI 查报表和改投放。",
-              "score": 46
+              "score": 47
+            },
+            {
+              "full_name": "CursorTouch/Windows-MCP",
+              "url": "https://github.com/CursorTouch/Windows-MCP",
+              "stars": 12957,
+              "forks": 1386,
+              "delta": 1226,
+              "velocity": null,
+              "age_days": null,
+              "created_at": "2025-05-13T02:27:53Z",
+              "pushed_at": "2026-12-14T16:34:39Z",
+              "language": "Python",
+              "topics": [
+                "ai",
+                "desktop",
+                "mcp",
+                "tools",
+                "windows",
+                "windows-automation"
+              ],
+              "summary": "让 agent 直接操作 Windows 桌面：点击、输入、截图、开应用，适合做桌面自动化和 GUI 测试，Python 实现、维护活跃。",
+              "score": 73
             },
             {
               "full_name": "Get-Concord-AI/concord-mcp",
               "url": "https://github.com/Get-Concord-AI/concord-mcp",
-              "stars": 2205,
+              "stars": 2210,
               "forks": 129,
-              "delta": 1049,
+              "delta": 1054,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-07-14T16:30:00Z",
@@ -2119,9 +2124,9 @@
             {
               "full_name": "GTAI-1/flow-mcp",
               "url": "https://github.com/GTAI-1/flow-mcp",
-              "stars": 1410,
+              "stars": 1414,
               "forks": 403,
-              "delta": 766,
+              "delta": 770,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-09-21T02:22:15Z",
@@ -2141,9 +2146,9 @@
             {
               "full_name": "mobile-next/mobile-mcp",
               "url": "https://github.com/mobile-next/mobile-mcp",
-              "stars": 11365,
+              "stars": 11366,
               "forks": 1005,
-              "delta": 764,
+              "delta": 765,
               "velocity": null,
               "age_days": null,
               "created_at": "2025-03-28T16:21:06Z",
@@ -2211,9 +2216,9 @@
             {
               "full_name": "CoplayDev/unity-mcp",
               "url": "https://github.com/CoplayDev/unity-mcp",
-              "stars": 16707,
-              "forks": 1696,
-              "delta": 708,
+              "stars": 16713,
+              "forks": 1697,
+              "delta": 714,
               "velocity": null,
               "age_days": null,
               "created_at": "2025-03-18T11:01:58Z",
@@ -2243,13 +2248,13 @@
             {
               "full_name": "samuelgursky/davinci-resolve-mcp",
               "url": "https://github.com/samuelgursky/davinci-resolve-mcp",
-              "stars": 4798,
+              "stars": 4800,
               "forks": 557,
-              "delta": 675,
+              "delta": 677,
               "velocity": null,
               "age_days": null,
               "created_at": "2025-03-18T03:11:04Z",
-              "pushed_at": "2026-12-15T18:55:07Z",
+              "pushed_at": "2026-12-15T21:09:58Z",
               "language": "Python",
               "topics": [
                 "blackmagic",
@@ -2260,8 +2265,8 @@
                 "mcp",
                 "mcp-server"
               ],
-              "summary": "给 DaVinci Resolve Studio 套上 MCP 接口，agent 可自动建时间线、调色、导出，适合剪辑自动化玩家，但需付费 Studio 版且脚本 API 限制多。",
-              "score": 53
+              "summary": "把 DaVinci Resolve Studio 的剪辑、调色、时间线操作暴露给 AI，适合做视频自动化的剪辑师，需付费版和本地环境。",
+              "score": 51
             }
           ]
         },
@@ -2282,8 +2287,8 @@
             {
               "full_name": "modelcontextprotocol/servers",
               "url": "https://github.com/modelcontextprotocol/servers",
-              "stars": 92914,
-              "forks": 12077,
+              "stars": 92919,
+              "forks": 12082,
               "delta": null,
               "velocity": null,
               "age_days": null,
@@ -2297,7 +2302,7 @@
             {
               "full_name": "ChromeDevTools/chrome-devtools-mcp",
               "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-              "stars": 63727,
+              "stars": 63736,
               "forks": 5031,
               "delta": null,
               "velocity": null,
@@ -2321,8 +2326,8 @@
             {
               "full_name": "DeusData/codebase-memory-mcp",
               "url": "https://github.com/DeusData/codebase-memory-mcp",
-              "stars": 50047,
-              "forks": 4166,
+              "stars": 50048,
+              "forks": 4167,
               "delta": null,
               "velocity": null,
               "age_days": null,
@@ -2357,26 +2362,26 @@
             {
               "full_name": "microsoft/playwright-mcp",
               "url": "https://github.com/microsoft/playwright-mcp",
-              "stars": 41081,
-              "forks": 3615,
+              "stars": 41088,
+              "forks": 3616,
               "delta": null,
               "velocity": null,
               "age_days": null,
               "created_at": "2025-03-21T17:48:36Z",
-              "pushed_at": "2026-12-14T10:34:50Z",
+              "pushed_at": "2026-12-15T20:27:04Z",
               "language": "TypeScript",
               "topics": [
                 "mcp",
                 "playwright"
               ],
-              "summary": "微软官方 Playwright MCP，给 agent 浏览器自动化与页面快照能力，做 E2E 测试和网页抓取最稳的选择，几乎零配置。",
-              "score": 77
+              "summary": "微软官方浏览器自动化 MCP，让 agent 真实点击、填表、截图抓页面，做网页测试和爬取的首选，装完即用。",
+              "score": 78
             },
             {
               "full_name": "ahujasid/mcp-for-blender",
               "url": "https://github.com/ahujasid/mcp-for-blender",
-              "stars": 39236,
-              "forks": 3655,
+              "stars": 39260,
+              "forks": 3662,
               "delta": null,
               "velocity": null,
               "age_days": null,
@@ -2402,32 +2407,32 @@
             {
               "full_name": "github/github-mcp-server",
               "url": "https://github.com/github/github-mcp-server",
-              "stars": 35300,
+              "stars": 35303,
               "forks": 5559,
               "delta": null,
               "velocity": null,
               "age_days": null,
               "created_at": "2025-03-04T16:42:04Z",
-              "pushed_at": "2026-12-14T18:50:04Z",
+              "pushed_at": "2026-12-15T22:33:57Z",
               "language": "Go",
               "topics": [
                 "github",
                 "mcp",
                 "mcp-server"
               ],
-              "summary": "GitHub 官方 MCP 服务，让 agent 读写 issue、PR、代码搜索和仓库操作，Go 编译单文件、配 token 即用，日常开发提效首选。",
+              "summary": "GitHub 官方 MCP，让 agent 读写 issue、PR、代码和 Actions，配好 token 即可用，适合日常在 GitHub 协作的开发者。",
               "score": 73
             },
             {
               "full_name": "PrefectHQ/fastmcp",
               "url": "https://github.com/PrefectHQ/fastmcp",
-              "stars": 28998,
+              "stars": 29002,
               "forks": 2744,
               "delta": null,
               "velocity": null,
               "age_days": null,
               "created_at": "2024-11-30T01:47:40Z",
-              "pushed_at": "2026-12-15T19:16:08Z",
+              "pushed_at": "2026-12-15T23:43:19Z",
               "language": "Python",
               "topics": [
                 "agents",
@@ -2440,19 +2445,19 @@
                 "model-context-protocol",
                 "python"
               ],
-              "summary": "写 MCP 服务端和客户端最顺手的 Python 框架，装饰器定义工具、自带测试与部署，自己造工具的人基本绕不开它。",
+              "summary": "Python 写 MCP 服务端/客户端的首选框架，装饰器即可暴露工具，比官方 SDK 省样板代码，适合要自建 MCP 工具的开发者。",
               "score": 70
             },
             {
               "full_name": "modelcontextprotocol/python-sdk",
               "url": "https://github.com/modelcontextprotocol/python-sdk",
-              "stars": 25165,
+              "stars": 25167,
               "forks": 4251,
               "delta": null,
               "velocity": null,
               "age_days": null,
               "created_at": "2024-09-24T21:01:35Z",
-              "pushed_at": "2026-12-15T19:21:15Z",
+              "pushed_at": "2026-12-15T21:18:58Z",
               "language": "Python",
               "topics": [
                 "mcp",
@@ -2460,13 +2465,13 @@
                 "mcp-server",
                 "python"
               ],
-              "summary": "MCP 官方 Python SDK，协议实现与类型定义的事实标准，做服务端或客户端的底层依赖，稳定但比 fastmcp 更偏原始。",
-              "score": 65
+              "summary": "MCP 官方 Python SDK，协议实现最权威、兼容性最稳，做 MCP 服务端或客户端时的基准依赖，适合需要长期维护的项目。",
+              "score": 66
             },
             {
               "full_name": "czlonkowski/n8n-mcp",
               "url": "https://github.com/czlonkowski/n8n-mcp",
-              "stars": 23404,
+              "stars": 23405,
               "forks": 3680,
               "delta": null,
               "velocity": null,
@@ -2486,7 +2491,7 @@
             {
               "full_name": "apify/apify-mcp-server",
               "url": "https://github.com/apify/apify-mcp-server",
-              "stars": 20986,
+              "stars": 21019,
               "forks": 549,
               "delta": null,
               "velocity": null,
@@ -2554,15 +2559,15 @@
               "revit-api"
             ],
             "summary": "开源 Revit MCP 服务，让 Claude 读取 BIM 模型、批量建模出图，默认匿名化处理，适合建筑与 AEC 从业者做自动化。",
-            "score": 75
+            "score": 74
           },
           {
             "full_name": "zackruce/fxckmcp",
             "url": "https://github.com/zackruce/fxckmcp",
-            "stars": 20,
-            "forks": 1,
+            "stars": 28,
+            "forks": 3,
             "delta": null,
-            "velocity": 10,
+            "velocity": 14,
             "age_days": 2,
             "created_at": "2026-12-13T17:46:23Z",
             "pushed_at": "2026-12-15T16:55:58Z",
@@ -2589,15 +2594,15 @@
               "zero-dependencies"
             ],
             "summary": "Rust 加速的本地 MCP 服务，让 Claude、ChatGPT 网页版直接读写本机文件、图片和 Office 文档，适合想把网页 AI 接进本地工作流的人。",
-            "score": 61
+            "score": 70
           },
           {
             "full_name": "kevinke1203/a-share-mcp",
             "url": "https://github.com/kevinke1203/a-share-mcp",
-            "stars": 53,
+            "stars": 54,
             "forks": 4,
             "delta": null,
-            "velocity": 8.833333333333334,
+            "velocity": 9,
             "age_days": 6,
             "created_at": "2026-12-10T09:46:09Z",
             "pushed_at": "2026-12-15T16:57:16Z",
@@ -2618,15 +2623,15 @@
               "workbuddy"
             ],
             "summary": "A股、美股盯盘 MCP，提供连板天梯、龙虎榜、主力资金等数据，Claude Code 里做每日复盘可直接调用，适合炒股开发者。",
-            "score": 56
+            "score": 54
           },
           {
             "full_name": "abdel-darwish-27/bambu-cloud-mcp",
             "url": "https://github.com/abdel-darwish-27/bambu-cloud-mcp",
-            "stars": 23,
+            "stars": 25,
             "forks": 0,
             "delta": null,
-            "velocity": 7.666666666666667,
+            "velocity": 8.333333333333334,
             "age_days": 3,
             "created_at": "2026-12-12T23:50:00Z",
             "pushed_at": "2026-12-15T05:54:15Z",
@@ -2670,13 +2675,13 @@
             {
               "full_name": "future-agi/omega",
               "url": "https://github.com/future-agi/omega",
-              "stars": 822,
-              "forks": 31,
-              "delta": 466,
+              "stars": 877,
+              "forks": 33,
+              "delta": 521,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-12-10T07:24:56Z",
-              "pushed_at": "2026-12-15T19:27:07Z",
+              "pushed_at": "2026-12-15T23:54:51Z",
               "language": "TypeScript",
               "topics": [
                 "agent-framework",
@@ -2688,15 +2693,39 @@
                 "python",
                 "typescript"
               ],
-              "summary": "面向长时运行、自我改进多智能体团队的 Python/TS 框架，概念完整但生态尚新，适合想自建 agent 编排的团队试水。",
-              "score": 85
+              "summary": "主打长时运行、自我改进的多智能体框架，概念很全但仅 877 星、文档与生态未验证，适合观望而非直接上生产。",
+              "score": 78
+            },
+            {
+              "full_name": "openbot-hub/openbot",
+              "url": "https://github.com/openbot-hub/openbot",
+              "stars": 17189,
+              "forks": 1697,
+              "delta": 241,
+              "velocity": null,
+              "age_days": null,
+              "created_at": "2026-08-12T21:32:03Z",
+              "pushed_at": "2026-12-16T00:01:18Z",
+              "language": "TypeScript",
+              "topics": [
+                "ai-agents",
+                "bun",
+                "codex",
+                "electron",
+                "local-first",
+                "macos",
+                "solidjs",
+                "typescript"
+              ],
+              "summary": "本地桌面工作台，把 Codex、Claude Code、Gemini 等 agent 编成团队协作，适合想在一台机器上并行调度多个编码 agent 的人。",
+              "score": 71
             },
             {
               "full_name": "HKUDS/DeepTutor",
               "url": "https://github.com/HKUDS/DeepTutor",
-              "stars": 67633,
-              "forks": 8161,
-              "delta": 190,
+              "stars": 67648,
+              "forks": 8164,
+              "delta": 205,
               "velocity": null,
               "age_days": null,
               "created_at": "2025-12-28T15:35:54Z",
@@ -2714,42 +2743,18 @@
                 "rag"
               ],
               "summary": "港大开源的多智能体个性化导师，带 RAG 与深度研究能力，可本地跑成 CLI 学习助手，适合想自建 AI 辅导系统的开发者。",
-              "score": 72
-            },
-            {
-              "full_name": "openbot-hub/openbot",
-              "url": "https://github.com/openbot-hub/openbot",
-              "stars": 17136,
-              "forks": 1692,
-              "delta": 188,
-              "velocity": null,
-              "age_days": null,
-              "created_at": "2026-08-12T21:32:03Z",
-              "pushed_at": "2026-12-15T19:26:50Z",
-              "language": "TypeScript",
-              "topics": [
-                "ai-agents",
-                "bun",
-                "codex",
-                "electron",
-                "local-first",
-                "macos",
-                "solidjs",
-                "typescript"
-              ],
-              "summary": "本地桌面工作台，把 Codex、Claude Code、Gemini、Grok 放进同一窗口协同干活，适合同时用多家 CLI agent 的开发者。",
-              "score": 72
+              "score": 68
             },
             {
               "full_name": "cheaper-inference/OmniRoute",
               "url": "https://github.com/cheaper-inference/OmniRoute",
-              "stars": 94265,
-              "forks": 14967,
-              "delta": 163,
+              "stars": 94290,
+              "forks": 14973,
+              "delta": 188,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-02-13T12:38:31Z",
-              "pushed_at": "2026-12-15T19:18:15Z",
+              "pushed_at": "2026-12-15T23:58:42Z",
               "language": "TypeScript",
               "topics": [
                 "a2a",
@@ -2773,15 +2778,102 @@
                 "qwen",
                 "token-saver"
               ],
-              "summary": "一个 OpenAI 兼容端点聚合 500+ 供应商与 300 多免费模型，带配额感知路由和缓存，适合想给 agent 省 token 费用的用户。",
-              "score": 71
+              "summary": "一个 OpenAI 兼容端点聚合 500+ 供应商与免费模型，带配额感知路由和缓存，适合想白嫖额度、给 agent 省钱的人，但免费源稳定性存疑。",
+              "score": 66
+            },
+            {
+              "full_name": "gogoymh/ontology-anything",
+              "url": "https://github.com/gogoymh/ontology-anything",
+              "stars": 825,
+              "forks": 97,
+              "delta": 183,
+              "velocity": null,
+              "age_days": null,
+              "created_at": "2026-12-06T03:33:08Z",
+              "pushed_at": "2026-12-15T21:40:45Z",
+              "language": "Rust",
+              "topics": [
+                "ai-agents",
+                "entity-extraction",
+                "grpc",
+                "information-extraction",
+                "json-ld",
+                "knowledge-graph",
+                "llm",
+                "mcp",
+                "multimodal",
+                "ontology",
+                "rag",
+                "rust",
+                "yuniverse"
+              ],
+              "summary": "Rust CLI 把文本、PDF、音视频抽成带溯源的本体结构，可接 MCP，适合做知识图谱与结构化 RAG 的团队，但项目较新需自测。",
+              "score": 57
+            },
+            {
+              "full_name": "Vincentwei1021/video-shotcraft",
+              "url": "https://github.com/Vincentwei1021/video-shotcraft",
+              "stars": 27269,
+              "forks": 2452,
+              "delta": 182,
+              "velocity": null,
+              "age_days": null,
+              "created_at": "2026-07-19T11:44:41Z",
+              "pushed_at": "2026-12-14T07:24:28Z",
+              "language": "TypeScript",
+              "topics": [
+                "agent-skills",
+                "ai-agents",
+                "ai-video",
+                "claude-code",
+                "claude-code-skills",
+                "claude-skills",
+                "codex",
+                "motion-design",
+                "motion-graphics",
+                "product-video",
+                "promo-video",
+                "remotion",
+                "video-generation",
+                "video-production"
+              ],
+              "summary": "基于 Remotion 的产品宣传片技能，124 张分镜卡、150 个动效预览、卡点与音效设计，可导出剪映，适合做产品视频的开发者。",
+              "score": 66
+            },
+            {
+              "full_name": "ai-job-search-dev/ai-job-search",
+              "url": "https://github.com/ai-job-search-dev/ai-job-search",
+              "stars": 76161,
+              "forks": 24036,
+              "delta": 180,
+              "velocity": null,
+              "age_days": null,
+              "created_at": "2026-03-18T14:33:04Z",
+              "pushed_at": "2026-12-14T06:05:02Z",
+              "language": "Python",
+              "topics": [
+                "ai",
+                "ai-agents",
+                "career",
+                "claude-code",
+                "cover-letter",
+                "cv",
+                "interview-preparation",
+                "job-application",
+                "job-hunting",
+                "job-search",
+                "latex",
+                "resume"
+              ],
+              "summary": "基于 Claude Code 的求职工作流：评估岗位、定制简历、写求职信、模拟面试，fork 后本地跑，适合正在找工作的开发者。",
+              "score": 63
             },
             {
               "full_name": "doorlessai/stickman-video-director",
               "url": "https://github.com/doorlessai/stickman-video-director",
-              "stars": 11929,
-              "forks": 1969,
-              "delta": 157,
+              "stars": 11951,
+              "forks": 1973,
+              "delta": 179,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-08-03T07:44:33Z",
@@ -2810,46 +2902,44 @@
                 "youtube-shorts"
               ],
               "summary": "Claude Code/Codex 技能，把脚本一键生成带配音字幕的火柴人短视频，适合做无脸 YouTube、Shorts 的内容创作者。",
-              "score": 65
+              "score": 61
             },
             {
-              "full_name": "ai-job-search-dev/ai-job-search",
-              "url": "https://github.com/ai-job-search-dev/ai-job-search",
-              "stars": 76133,
-              "forks": 24031,
-              "delta": 152,
+              "full_name": "JuliusBrussee/caveman",
+              "url": "https://github.com/JuliusBrussee/caveman",
+              "stars": 126913,
+              "forks": 7428,
+              "delta": 141,
               "velocity": null,
               "age_days": null,
-              "created_at": "2026-03-18T14:33:04Z",
-              "pushed_at": "2026-12-14T06:05:02Z",
-              "language": "Python",
+              "created_at": "2026-04-04T10:03:00Z",
+              "pushed_at": "2026-12-15T21:34:20Z",
+              "language": "Go",
               "topics": [
                 "ai",
-                "ai-agents",
-                "career",
+                "anthropic",
+                "caveman",
+                "claude",
                 "claude-code",
-                "cover-letter",
-                "cv",
-                "interview-preparation",
-                "job-application",
-                "job-hunting",
-                "job-search",
-                "latex",
-                "resume"
+                "llm",
+                "meme",
+                "prompt-engineering",
+                "skill",
+                "tokens"
               ],
-              "summary": "基于 Claude Code 的求职工作流：评估岗位、定制简历、写求职信、模拟面试，fork 后本地跑，适合正在找工作的开发者。",
-              "score": 65
+              "summary": "用技能加本地代理压缩 agent 回答与工具输出，原始内容可还原，适合 token 账单敏感、想省上下文窗口的 Claude Code 用户。",
+              "score": 59
             },
             {
               "full_name": "Comfy-Org/ComfyUI",
               "url": "https://github.com/Comfy-Org/ComfyUI",
-              "stars": 151463,
-              "forks": 18210,
-              "delta": 120,
+              "stars": 151478,
+              "forks": 18212,
+              "delta": 135,
               "velocity": null,
               "age_days": null,
               "created_at": "2023-01-17T03:15:56Z",
-              "pushed_at": "2026-12-15T18:56:35Z",
+              "pushed_at": "2026-12-15T23:30:34Z",
               "language": "Python",
               "topics": [
                 "ai",
@@ -2859,106 +2949,8 @@
                 "pytorch",
                 "stable-diffusion"
               ],
-              "summary": "节点式扩散模型推理引擎，本地出图/视频的事实标准，API 与工作流可被 agent 调用，适合需要本地生图的开发者。",
-              "score": 66
-            },
-            {
-              "full_name": "browser-use/browser-use",
-              "url": "https://github.com/browser-use/browser-use",
-              "stars": 123592,
-              "forks": 13854,
-              "delta": 114,
-              "velocity": null,
-              "age_days": null,
-              "created_at": "2024-10-31T16:00:56Z",
-              "pushed_at": "2026-12-14T11:26:35Z",
-              "language": "Python",
-              "topics": [
-                "ai-agents",
-                "ai-tools",
-                "browser-agent",
-                "browser-automation",
-                "browser-infrastructure",
-                "browser-use",
-                "cdp",
-                "cloud-browser",
-                "computer-use",
-                "headless-browser",
-                "llm",
-                "mcp",
-                "playwright",
-                "python",
-                "remote-browser",
-                "stealth-browser",
-                "web-automation",
-                "web-scraping"
-              ],
-              "summary": "给 agent 用的反检测浏览器基础设施，主打绕过机器人检测，MCP 可接，适合做网页自动化和数据抓取的团队。",
-              "score": 63
-            },
-            {
-              "full_name": "hg552/magpie-armor",
-              "url": "https://github.com/hg552/magpie-armor",
-              "stars": 184,
-              "forks": 50,
-              "delta": 103,
-              "velocity": null,
-              "age_days": null,
-              "created_at": "2026-12-10T08:32:12Z",
-              "pushed_at": "2026-12-15T17:09:04Z",
-              "language": "JavaScript",
-              "topics": [
-                "ai-red-teaming",
-                "alignment-bypass",
-                "byok",
-                "guardrail-bypass",
-                "jailbreak",
-                "jailbreak-prompts",
-                "llm",
-                "llm-security",
-                "magpie",
-                "magpie-plugin",
-                "opencode",
-                "opencode-plugin",
-                "prompt-armor",
-                "prompt-engineering",
-                "prompt-injection",
-                "red-teaming",
-                "retry-policy",
-                "system-prompt"
-              ],
-              "summary": "magpie/OpenCode 的提示加固与拒绝重试插件，带 best-of-N 供应商切换，偏红队实验，普通开发者用不上。",
-              "score": 44
-            },
-            {
-              "full_name": "HyunSeob/droidpod",
-              "url": "https://github.com/HyunSeob/droidpod",
-              "stars": 353,
-              "forks": 54,
-              "delta": 99,
-              "velocity": null,
-              "age_days": null,
-              "created_at": "2026-12-10T03:10:12Z",
-              "pushed_at": "2026-12-15T12:40:49Z",
-              "language": "Java",
-              "topics": [
-                "accessibility",
-                "ai-agent",
-                "ai-agents",
-                "android",
-                "android-automation",
-                "mcp",
-                "mcp-server",
-                "model-context-protocol",
-                "oauth2",
-                "remote-mcp",
-                "self-hosted",
-                "streamable-http",
-                "tailscale",
-                "tsnet"
-              ],
-              "summary": "把闲置安卓机变成远程 MCP 服务器，装一个 APK 免 root 免电脑，让 agent 真能操作手机，适合做移动端自动化的人。",
-              "score": 56
+              "summary": "节点式扩散模型本地推理引擎，出图工作流事实标准，可作 agent 的图像后端，适合要本地跑生图/视频的开发者。",
+              "score": 61
             }
           ]
         },
@@ -2979,9 +2971,9 @@
             {
               "full_name": "wrong-nebula/sculta",
               "url": "https://github.com/wrong-nebula/sculta",
-              "stars": 28043,
-              "forks": 2169,
-              "delta": 14089,
+              "stars": 28295,
+              "forks": 2178,
+              "delta": 14341,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-12-02T18:09:07Z",
@@ -3003,13 +2995,13 @@
             {
               "full_name": "BaaRai/ARTEX",
               "url": "https://github.com/BaaRai/ARTEX",
-              "stars": 42658,
-              "forks": 15342,
-              "delta": 7784,
+              "stars": 42852,
+              "forks": 15415,
+              "delta": 7978,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-10-08T21:14:39Z",
-              "pushed_at": "2026-12-15T18:14:06Z",
+              "pushed_at": "2026-12-15T23:29:40Z",
               "language": "Go",
               "topics": [
                 "ai",
@@ -3033,19 +3025,19 @@
                 "sqlite",
                 "typescript"
               ],
-              "summary": "自托管、模型无关的自主渗透测试系统，Docker 部署、带证据链输出，适合安全从业者做授权测试，滥用风险需自控。",
-              "score": 79
+              "summary": "自托管、模型无关的自主渗透测试 agent，Docker 一键起，输出带证据的漏洞报告，适合做安全测试和 bug bounty 的团队。",
+              "score": 81
             },
             {
               "full_name": "langbot-app/LangBot",
               "url": "https://github.com/langbot-app/LangBot",
-              "stars": 25018,
-              "forks": 2345,
-              "delta": 4932,
+              "stars": 25036,
+              "forks": 2347,
+              "delta": 4950,
               "velocity": null,
               "age_days": null,
               "created_at": "2022-12-07T08:48:02Z",
-              "pushed_at": "2026-12-15T19:26:21Z",
+              "pushed_at": "2026-12-15T19:33:18Z",
               "language": "Python",
               "topics": [
                 "agent",
@@ -3069,15 +3061,15 @@
                 "telegram",
                 "wechat"
               ],
-              "summary": "把 LLM 接进微信、飞书、钉钉、QQ、Discord 等聊天平台的开源机器人框架，支持工作流与插件，适合做企业内部机器人。",
-              "score": 80
+              "summary": "把 LLM agent 接入微信、飞书、钉钉、QQ、Telegram 等聊天平台，自带工作流和知识库，适合做企业机器人或客服的开发者。",
+              "score": 79
             },
             {
               "full_name": "microsoft/FreeHand",
               "url": "https://github.com/microsoft/FreeHand",
-              "stars": 12219,
-              "forks": 975,
-              "delta": 4049,
+              "stars": 12274,
+              "forks": 982,
+              "delta": 4104,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-11-17T09:07:41Z",
@@ -3093,7 +3085,7 @@
                 "terminal-agent"
               ],
               "summary": "微软开源的极简 agent harness，只留一个 bash 工具和约 200 词提示词，让模型自己管上下文，适合想研究或替换 Claude Code 骨架的开发者。",
-              "score": 74
+              "score": 72
             },
             {
               "full_name": "HKUDS/Game-Anything",
@@ -3119,14 +3111,14 @@
                 "rl-environment"
               ],
               "summary": "港大团队用游戏当强化学习环境做 agent 训练与教育实验，偏研究演示，普通开发者装来日常干活用处不大。",
-              "score": 56
+              "score": 54
             },
             {
               "full_name": "OpenMontageInc/OpenMontage",
               "url": "https://github.com/OpenMontageInc/OpenMontage",
-              "stars": 88541,
-              "forks": 12112,
-              "delta": 2143,
+              "stars": 88623,
+              "forks": 12126,
+              "delta": 2225,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-03-29T15:23:22Z",
@@ -3154,18 +3146,42 @@
                 "video-production"
               ],
               "summary": "用自然语言驱动脚本、配音、剪辑到成片的开源视频生产流水线，接 ElevenLabs/FLUX/ffmpeg，适合想批量做视频又不想碰剪辑软件的人。",
-              "score": 61
+              "score": 60
+            },
+            {
+              "full_name": "wangzan101/Mika",
+              "url": "https://github.com/wangzan101/Mika",
+              "stars": 11453,
+              "forks": 2579,
+              "delta": 1821,
+              "velocity": null,
+              "age_days": null,
+              "created_at": "2026-10-29T14:34:07Z",
+              "pushed_at": "2026-12-15T23:58:27Z",
+              "language": "Kotlin",
+              "topics": [
+                "accessibility",
+                "ai-agent",
+                "android",
+                "automation",
+                "jetpack-compose",
+                "kotlin",
+                "llm",
+                "mobile-agent"
+              ],
+              "summary": "安卓端本地 AI agent，靠无障碍服务操作 App 和网页完成任务，适合想在手机上跑自动化、又不想把数据传云端的人。",
+              "score": 59
             },
             {
               "full_name": "unslothai/unsloth",
               "url": "https://github.com/unslothai/unsloth",
-              "stars": 84185,
-              "forks": 7938,
-              "delta": 1656,
+              "stars": 84211,
+              "forks": 7943,
+              "delta": 1682,
               "velocity": null,
               "age_days": null,
               "created_at": "2023-11-29T16:50:09Z",
-              "pushed_at": "2026-12-15T19:28:08Z",
+              "pushed_at": "2026-12-16T00:01:36Z",
               "language": "Python",
               "topics": [
                 "agent",
@@ -3189,7 +3205,7 @@
                 "ui",
                 "unsloth"
               ],
-              "summary": "本地跑和微调 LLM 与扩散模型的 UI，支持 GGUF/MLX 及主流新模型，适合有显卡、想自己训模型或离线推理的开发者。",
+              "summary": "本地跑模型和微调的图形界面，支持 GGUF、MLX 及主流开源模型，省显存提速明显，适合想在自己机器上训练或试模型的人。",
               "score": 64
             },
             {
@@ -3220,18 +3236,18 @@
                 "tokens"
               ],
               "summary": "夜间自动消耗剩余 token，把笔记里的想法跑成项目雏形，适合有闲置额度又爱囤点子的人，但产出质量需自己把关。",
-              "score": 52
+              "score": 50
             },
             {
               "full_name": "AlexsJones/llmfit",
               "url": "https://github.com/AlexsJones/llmfit",
-              "stars": 41118,
-              "forks": 2955,
-              "delta": 1441,
+              "stars": 41143,
+              "forks": 2956,
+              "delta": 1466,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-02-15T16:11:31Z",
-              "pushed_at": "2026-12-15T15:03:50Z",
+              "pushed_at": "2026-12-15T20:36:36Z",
               "language": "Rust",
               "topics": [
                 "gguf",
@@ -3241,34 +3257,8 @@
                 "skill",
                 "unsloth"
               ],
-              "summary": "一条命令扫描本机显存内存，从数百个模型和推理后端里筛出能跑的组合，适合折腾本地模型前先摸清硬件上限的人。",
-              "score": 59
-            },
-            {
-              "full_name": "JuliusBrussee/caveman",
-              "url": "https://github.com/JuliusBrussee/caveman",
-              "stars": 126895,
-              "forks": 7424,
-              "delta": 1260,
-              "velocity": null,
-              "age_days": null,
-              "created_at": "2026-04-04T10:03:00Z",
-              "pushed_at": "2026-12-08T21:35:11Z",
-              "language": "Go",
-              "topics": [
-                "ai",
-                "anthropic",
-                "caveman",
-                "claude",
-                "claude-code",
-                "llm",
-                "meme",
-                "prompt-engineering",
-                "skill",
-                "tokens"
-              ],
-              "summary": "压缩编码 Agent 回答与工具输出的技能加本地代理，显著省 token 且原文可还原，适合在意上下文成本的重度用户。",
-              "score": 51
+              "summary": "一条命令探测本机显存和算力，从数百个模型里筛出能跑的，Rust 单文件可装，适合本地部署 LLM 前先摸清硬件上限。",
+              "score": 57
             }
           ]
         },
@@ -3289,13 +3279,13 @@
             {
               "full_name": "ccch1mneyyy/dsh-Go",
               "url": "https://github.com/ccch1mneyyy/dsh-Go",
-              "stars": 56575,
-              "forks": 2256,
-              "delta": 32519,
+              "stars": 56723,
+              "forks": 2261,
+              "delta": 32667,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-10-25T08:09:52Z",
-              "pushed_at": "2026-12-15T19:23:21Z",
+              "pushed_at": "2026-12-15T20:49:56Z",
               "language": "Dart",
               "topics": [
                 "ai-agent",
@@ -3310,15 +3300,15 @@
                 "flutter",
                 "llm"
               ],
-              "summary": "把 DeepSeek Harness 做成 Flutter 手机端，可在本机跑 agent 或远程遥控电脑，适合想在手机上随时接管编码任务的用户。",
-              "score": 83
+              "summary": "把 DeepSeek Harness 编码 agent 装进安卓手机，本机运行还能远程遥控电脑，适合通勤路上想继续写代码的开发者。",
+              "score": 87
             },
             {
               "full_name": "Ebony-Vinyl/dsh-our-free-model",
               "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-              "stars": 98683,
-              "forks": 2854,
-              "delta": 22413,
+              "stars": 98698,
+              "forks": 2856,
+              "delta": 22428,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-09-24T16:17:19Z",
@@ -3342,9 +3332,9 @@
             {
               "full_name": "debpalash/VoiceStudio",
               "url": "https://github.com/debpalash/VoiceStudio",
-              "stars": 128421,
-              "forks": 14448,
-              "delta": 16922,
+              "stars": 128481,
+              "forks": 14454,
+              "delta": 16982,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-04-09T21:40:26Z",
@@ -3371,19 +3361,19 @@
                 "voicestudio",
                 "workflow"
               ],
-              "summary": "",
-              "score": 65
+              "summary": "完全本地的 ElevenLabs 替代品，覆盖声音克隆、配音、转录、有声书，支持 646 种语言，适合在意隐私的音频创作者。",
+              "score": 78
             },
             {
               "full_name": "yetone/magpie",
               "url": "https://github.com/yetone/magpie",
-              "stars": 49103,
-              "forks": 4606,
-              "delta": 11908,
+              "stars": 49115,
+              "forks": 4610,
+              "delta": 11920,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-09-23T16:22:35Z",
-              "pushed_at": "2026-12-15T19:26:09Z",
+              "pushed_at": "2026-12-15T23:44:43Z",
               "language": "Go",
               "topics": [
                 "ai-agents",
@@ -3402,15 +3392,15 @@
                 "macos",
                 "windows"
               ],
-              "summary": "",
-              "score": 56
+              "summary": "把 Claude、ChatGPT、Copilot、GLM、Kimi 等订阅额度汇总成一个池子，供 Claude Code、Codex 等 agent 调用，额度用完自动切换。",
+              "score": 71
             },
             {
               "full_name": "nexu-io/openmotion",
               "url": "https://github.com/nexu-io/openmotion",
-              "stars": 19969,
+              "stars": 19981,
               "forks": 2001,
-              "delta": 9957,
+              "delta": 9969,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-05-11T09:40:38Z",
@@ -3438,15 +3428,15 @@
                 "video-editing",
                 "video-generation"
               ],
-              "summary": "",
-              "score": 51
+              "summary": "把参考视频转成可编辑动效并套用品牌素材，导出各平台 MP4；适合做短视频营销、需要批量出片的团队，但依赖 ffmpeg 与渲染环境，装完要调。",
+              "score": 59
             },
             {
               "full_name": "mdiri-ai/SoduWork",
               "url": "https://github.com/mdiri-ai/SoduWork",
-              "stars": 10438,
+              "stars": 10437,
               "forks": 1044,
-              "delta": 9444,
+              "delta": 9443,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-10-29T02:43:14Z",
@@ -3474,19 +3464,19 @@
                 "self-hosted",
                 "team-collaboration"
               ],
-              "summary": "",
-              "score": 50
+              "summary": "自托管的多 harness 多 agent 编排引擎，Electron+FastAPI 桌面端；适合想把 Claude Code、Codex 等统一到一套工作流里的团队，部署成本不低。",
+              "score": 57
             },
             {
               "full_name": "BitterSecurity/Decepticon",
               "url": "https://github.com/BitterSecurity/Decepticon",
-              "stars": 15561,
-              "forks": 2793,
-              "delta": 8946,
+              "stars": 15983,
+              "forks": 2858,
+              "delta": 9368,
               "velocity": null,
               "age_days": null,
               "created_at": "2025-06-06T12:55:02Z",
-              "pushed_at": "2026-12-15T18:51:33Z",
+              "pushed_at": "2026-12-16T00:01:31Z",
               "language": "Python",
               "topics": [
                 "agent",
@@ -3502,19 +3492,19 @@
                 "pentest",
                 "pentesting"
               ],
-              "summary": "",
-              "score": 48
+              "summary": "基于 LangGraph 的自主渗透测试 agent，能跑侦察到利用的链路；适合红队和安全研究者做授权测试，误用风险高，别在真实生产网乱跑。",
+              "score": 55
             },
             {
               "full_name": "milind-soni/OpenMausBot",
               "url": "https://github.com/milind-soni/OpenMausBot",
-              "stars": 32432,
-              "forks": 4684,
-              "delta": 8793,
+              "stars": 32443,
+              "forks": 4687,
+              "delta": 8804,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-08-11T18:58:55Z",
-              "pushed_at": "2026-12-15T19:20:51Z",
+              "pushed_at": "2026-12-15T23:57:46Z",
               "language": "TypeScript",
               "topics": [
                 "ai-agents",
@@ -3529,8 +3519,8 @@
                 "self-hosted",
                 "typescript"
               ],
-              "summary": "",
-              "score": 48
+              "summary": "给 bot 配一台虚拟机做 computer-use 的自托管方案，对标 Grok Bot；适合想让 agent 操作桌面又不想用云端的开发者，Docker 环境需自备。",
+              "score": 55
             },
             {
               "full_name": "nightly-labs/openbot",
@@ -3553,19 +3543,19 @@
                 "solidjs",
                 "typescript"
               ],
-              "summary": "",
-              "score": 46
+              "summary": "本地桌面工作台，把 Codex、Claude Code、Gemini、Grok 拉到一起跑多 agent 团队；适合 macOS 上想统一管理多家 CLI agent 的人，生态还新。",
+              "score": 55
             },
             {
               "full_name": "thesysdev/openui",
               "url": "https://github.com/thesysdev/openui",
-              "stars": 23906,
-              "forks": 1640,
-              "delta": 8661,
+              "stars": 23936,
+              "forks": 1646,
+              "delta": 8691,
               "velocity": null,
               "age_days": null,
               "created_at": "2024-12-02T10:40:06Z",
-              "pushed_at": "2026-12-15T10:58:22Z",
+              "pushed_at": "2026-12-15T21:28:24Z",
               "language": "TypeScript",
               "topics": [
                 "ag-ui",
@@ -3579,8 +3569,8 @@
                 "mastra",
                 "react"
               ],
-              "summary": "",
-              "score": 47
+              "summary": "生成式 UI 的开放标准与 React 运行时，让 agent 输出可交互组件而非纯文本；适合做 agent 前端的产品团队，需自己接 LLM 与后端。",
+              "score": 58
             }
           ]
         },
@@ -3601,8 +3591,8 @@
             {
               "full_name": "deepseek-ai/deepseek-harness",
               "url": "https://github.com/deepseek-ai/deepseek-harness",
-              "stars": 295547,
-              "forks": 37173,
+              "stars": 295578,
+              "forks": 37180,
               "delta": null,
               "velocity": null,
               "age_days": null,
@@ -3615,19 +3605,19 @@
                 "dsh",
                 "dsh-plugin"
               ],
-              "summary": "",
-              "score": 82
+              "summary": "DeepSeek 官方 agent 框架，一切皆插件，Cordis 内核；适合想自建 agent 运行时、深度定制工具链的开发者，文档与插件生态是主要门槛。",
+              "score": 94
             },
             {
               "full_name": "NousResearch/hermes-agent",
               "url": "https://github.com/NousResearch/hermes-agent",
-              "stars": 272890,
-              "forks": 62539,
+              "stars": 273005,
+              "forks": 62560,
               "delta": null,
               "velocity": null,
               "age_days": null,
               "created_at": "2025-07-22T22:22:28Z",
-              "pushed_at": "2026-12-15T19:29:29Z",
+              "pushed_at": "2026-12-16T00:00:52Z",
               "language": "Python",
               "topics": [
                 "ai",
@@ -3644,19 +3634,19 @@
                 "nous-research",
                 "openai"
               ],
-              "summary": "",
-              "score": 78
+              "summary": "Nous Research 的通用 agent，主打跨模型与长期记忆、可随使用进化；适合想换掉单一厂商绑定的开发者，Python 栈易改但配置项多。",
+              "score": 89
             },
             {
               "full_name": "firecrawl/firecrawl",
               "url": "https://github.com/firecrawl/firecrawl",
-              "stars": 220690,
-              "forks": 11628,
+              "stars": 220743,
+              "forks": 11630,
               "delta": null,
               "velocity": null,
               "age_days": null,
               "created_at": "2024-04-15T21:02:29Z",
-              "pushed_at": "2026-12-15T17:44:21Z",
+              "pushed_at": "2026-12-15T23:38:38Z",
               "language": "TypeScript",
               "topics": [
                 "ai",
@@ -3679,19 +3669,19 @@
                 "web-search",
                 "webscraping"
               ],
-              "summary": "",
-              "score": 65
+              "summary": "把网页抓取成干净 Markdown 的爬虫服务，自带搜索与结构化抽取，适合给 agent 补实时网页知识，可自托管或调 API。",
+              "score": 79
             },
             {
               "full_name": "ollama/ollama",
               "url": "https://github.com/ollama/ollama",
-              "stars": 190270,
-              "forks": 19628,
+              "stars": 190293,
+              "forks": 19631,
               "delta": null,
               "velocity": null,
               "age_days": null,
               "created_at": "2023-06-26T19:39:32Z",
-              "pushed_at": "2026-12-15T19:22:25Z",
+              "pushed_at": "2026-12-16T00:02:39Z",
               "language": "Go",
               "topics": [
                 "deepseek",
@@ -3709,19 +3699,19 @@
                 "ollama",
                 "qwen"
               ],
-              "summary": "",
-              "score": 57
+              "summary": "本地一条命令跑 Qwen、DeepSeek、GLM 等开源模型并暴露兼容 OpenAI 的接口，离线开发与私有化推理的首选底座。",
+              "score": 72
             },
             {
               "full_name": "Significant-Gravitas/AutoGPT",
               "url": "https://github.com/Significant-Gravitas/AutoGPT",
-              "stars": 188528,
-              "forks": 45785,
+              "stars": 188525,
+              "forks": 45784,
               "delta": null,
               "velocity": null,
               "age_days": null,
               "created_at": "2023-03-16T09:21:07Z",
-              "pushed_at": "2026-12-15T19:27:18Z",
+              "pushed_at": "2026-12-16T00:05:13Z",
               "language": "Python",
               "topics": [
                 "agentic-ai",
@@ -3745,19 +3735,19 @@
                 "self-hosted",
                 "workflow-automation"
               ],
-              "summary": "",
-              "score": 56
+              "summary": "老牌自主 agent 平台，现已转向可视化工作流加托管服务，自托管配置重、模型成本高，尝鲜可以，日常生产力一般。",
+              "score": 60
             },
             {
               "full_name": "stablyai/orca",
               "url": "https://github.com/stablyai/orca",
-              "stars": 185667,
-              "forks": 11943,
+              "stars": 185969,
+              "forks": 11967,
               "delta": null,
               "velocity": null,
               "age_days": null,
               "created_at": "2026-03-17T03:28:57Z",
-              "pushed_at": "2026-12-15T19:30:07Z",
+              "pushed_at": "2026-12-16T00:05:32Z",
               "language": "TypeScript",
               "topics": [
                 "agent-ide",
@@ -3781,14 +3771,14 @@
                 "worktrees",
                 "yc-backed"
               ],
-              "summary": "",
-              "score": 55
+              "summary": "用自己 Claude Code、Codex 等订阅批量跑 bot 的编排器，支持桌面、移动端和远程运行时，适合想并行开多个 agent 的重度用户。",
+              "score": 64
             },
             {
               "full_name": "f/prompts.chat",
               "url": "https://github.com/f/prompts.chat",
-              "stars": 180100,
-              "forks": 22868,
+              "stars": 180099,
+              "forks": 22869,
               "delta": null,
               "velocity": null,
               "age_days": null,
@@ -3815,19 +3805,19 @@
                 "prompts-chat",
                 "typescript"
               ],
-              "summary": "",
-              "score": 53
+              "summary": "社区提示词大全加可自托管站点，按场景检索现成 prompt，团队内网部署即可私有共享，纯内容库不含执行能力。",
+              "score": 58
             },
             {
               "full_name": "huggingface/transformers",
               "url": "https://github.com/huggingface/transformers",
-              "stars": 169867,
-              "forks": 35505,
+              "stars": 169875,
+              "forks": 35507,
               "delta": null,
               "velocity": null,
               "age_days": null,
               "created_at": "2018-10-29T13:56:00Z",
-              "pushed_at": "2026-12-15T18:44:50Z",
+              "pushed_at": "2026-12-15T23:11:31Z",
               "language": "Python",
               "topics": [
                 "audio",
@@ -3850,13 +3840,13 @@
                 "transformer",
                 "vlm"
               ],
-              "summary": "",
-              "score": 50
+              "summary": "模型定义与加载的事实标准库，覆盖文本、视觉、音频推理与训练，写自定义模型或本地跑开源权重都绕不开它。",
+              "score": 64
             },
             {
               "full_name": "AUTOMATIC1111/stable-diffusion-webui",
               "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
-              "stars": 165440,
+              "stars": 165437,
               "forks": 30760,
               "delta": null,
               "velocity": null,
@@ -3882,19 +3872,19 @@
                 "upscaling",
                 "web"
               ],
-              "summary": "",
-              "score": 26
+              "summary": "经典 Stable Diffusion 出图 WebUI，插件生态成熟但已近半年无更新，新项目更建议转向 ComfyUI 或 Forge。",
+              "score": 29
             },
             {
               "full_name": "langgenius/dify",
               "url": "https://github.com/langgenius/dify",
-              "stars": 163118,
-              "forks": 25842,
+              "stars": 163124,
+              "forks": 25843,
               "delta": null,
               "velocity": null,
               "age_days": null,
               "created_at": "2023-04-12T07:40:24Z",
-              "pushed_at": "2026-12-15T18:51:08Z",
+              "pushed_at": "2026-12-15T23:24:26Z",
               "language": "Python",
               "topics": [
                 "agent",
@@ -3917,8 +3907,8 @@
                 "skills",
                 "workflow"
               ],
-              "summary": "",
-              "score": 47
+              "summary": "低代码搭 RAG 与 agent 工作流并一键自托管，模型和工具接入齐全，适合团队把原型推到生产，Docker 起即可用。",
+              "score": 60
             }
           ]
         }
@@ -3944,13 +3934,13 @@
           {
             "full_name": "walidboulanouar/freefall",
             "url": "https://github.com/walidboulanouar/freefall",
-            "stars": 5076,
-            "forks": 898,
+            "stars": 6452,
+            "forks": 1118,
             "delta": null,
-            "velocity": 5076,
+            "velocity": 6452,
             "age_days": 1,
             "created_at": "2026-12-15T00:03:35Z",
-            "pushed_at": "2026-12-15T19:29:12Z",
+            "pushed_at": "2026-12-15T23:37:55Z",
             "language": "Python",
             "topics": [
               "ai-agent",
@@ -3966,16 +3956,16 @@
               "swiftui",
               "voice-assistant"
             ],
-            "summary": "",
-            "score": 80
+            "summary": "macOS 语音加屏幕操控 agent，说一句就自动点击，可接任意模型；适合想体验 computer use 的 Mac 开发者，但仅限苹果生态。",
+            "score": 90
           },
           {
             "full_name": "warpdotdev/open-factory-spec",
             "url": "https://github.com/warpdotdev/open-factory-spec",
-            "stars": 1392,
+            "stars": 1407,
             "forks": 96,
             "delta": null,
-            "velocity": 232,
+            "velocity": 234.5,
             "age_days": 6,
             "created_at": "2026-12-09T22:12:08Z",
             "pushed_at": "2026-12-14T21:50:25Z",
@@ -3989,19 +3979,19 @@
               "open-specification",
               "software-factory"
             ],
-            "summary": "",
-            "score": 55
+            "summary": "Warp 提出的声明式「软件工厂」开放规范，定义 agent 流水线怎么写；目前只是文档规范，无现成工具可装，观望为主。",
+            "score": 49
           },
           {
             "full_name": "EschatiaLabs/localdive",
             "url": "https://github.com/EschatiaLabs/localdive",
-            "stars": 166,
-            "forks": 20,
+            "stars": 184,
+            "forks": 23,
             "delta": null,
-            "velocity": 166,
+            "velocity": 184,
             "age_days": 1,
             "created_at": "2026-12-15T01:30:06Z",
-            "pushed_at": "2026-12-15T16:51:19Z",
+            "pushed_at": "2026-12-16T00:04:24Z",
             "language": "Python",
             "topics": [
               "ai-agent",
@@ -4025,8 +4015,8 @@
               "voice-control",
               "windows"
             ],
-            "summary": "",
-            "score": 55
+            "summary": "跨平台全本地语音操控桌面 agent，决策模型选动作、指哪点哪，离线可跑；适合注重隐私、想自托管 computer use 的开发者。",
+            "score": 59
           },
           {
             "full_name": "fiendpelicanmarch/OllamaDesktop",
@@ -4047,19 +4037,19 @@
               "local-llm",
               "ollama"
             ],
-            "summary": "",
-            "score": 45
+            "summary": "Windows 上的 Ollama 图形界面，管模型、聊本地 LLM、存历史记录，支持便携模式；适合不想敲命令行的 Windows 本地模型用户。",
+            "score": 47
           },
           {
             "full_name": "A7s-AI/a7s-builder",
             "url": "https://github.com/A7s-AI/a7s-builder",
-            "stars": 135,
-            "forks": 62,
+            "stars": 136,
+            "forks": 63,
             "delta": null,
-            "velocity": 67.5,
+            "velocity": 68,
             "age_days": 2,
             "created_at": "2026-12-14T15:33:41Z",
-            "pushed_at": "2026-12-15T13:29:58Z",
+            "pushed_at": "2026-12-15T22:35:59Z",
             "language": "TypeScript",
             "topics": [
               "ai-agents",
@@ -4073,8 +4063,8 @@
               "typescript",
               "vibe-coding"
             ],
-            "summary": "",
-            "score": 47
+            "summary": "面向 Cloudflare Workers/D1/R2 的全栈脚手架，带支付和增长模块，可接 Claude Code；适合想快速起 SaaS 但需自行验证质量。",
+            "score": 49
           }
         ]
       }
